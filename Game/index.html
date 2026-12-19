@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b14">
+<title>DARK QUIZ | مسابقه اطلاعات عمومی</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#080b14;--panel:#111827;--panel2:#172033;--line:#26334a;--text:#f4f7ff;--muted:#9aa8bf;--purple:#8b5cf6;--cyan:#22d3ee;--green:#34d399;--red:#fb7185;--gold:#fbbf24}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#20234d 0%,#0b1020 42%,var(--bg) 75%);color:var(--text);font-family:Vazirmatn, sans-serif;min-height:100vh}
+button,input{font:inherit}button{border:0;cursor:pointer;color:white;font-weight:800;transition:.2s}button:disabled{opacity:.45;cursor:not-allowed}
+.wrap{width:min(1100px,94%);margin:auto;padding:26px 0 50px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,var(--purple),var(--cyan));display:grid;place-items:center;font-size:23px;box-shadow:0 8px 30px #8b5cf655}.brand h1{font-size:20px;letter-spacing:1.5px;margin:0;font-weight:900}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:0}
+.pill{border:1px solid var(--line);border-radius:30px;padding:8px 13px;color:var(--muted);font-size:12px;background:#ffffff08}
+.panel{background:linear-gradient(145deg,#141c2d,#0e1422);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,4vw,34px);box-shadow:0 18px 60px #0005}
+.center{text-align:center}.hero{padding:35px 10px 24px}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:2px}.hero h2{font-size:clamp(32px,7vw,62px);line-height:1.2;margin:12px 0;background:linear-gradient(90deg,#fff,#b9a7ff,#6ee7f9);color:transparent;background-clip:text}.hero p{color:var(--muted);max-width:560px;margin:0 auto 25px;line-height:2}
+.btn{padding:14px 22px;border-radius:14px;background:linear-gradient(100deg,#7c3aed,#4f46e5);box-shadow:0 8px 25px #6d4aff38}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn.secondary{background:#202b40;border:1px solid #34445f;box-shadow:none}.btn.green{background:linear-gradient(100deg,#059669,#0d9488)}.btn.full{width:100%}
+.input{width:100%;background:#090f1d;border:1px solid #34445f;border-radius:13px;padding:14px;color:white;outline:none}.input:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #22d3ee18}.field{display:grid;gap:8px;text-align:right;margin:14px 0}.field label{font-size:13px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.stat{background:#0b1220;border:1px solid var(--line);border-radius:16px;padding:16px}.stat b{font-size:25px;display:block}.stat span{font-size:12px;color:var(--muted)}
+.roomcode{font-size:clamp(38px,9vw,66px);font-weight:900;letter-spacing:8px;color:var(--cyan);text-shadow:0 0 30px #22d3ee55;margin:5px 0}
+.players{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:18px 0}.player{background:#0b1220;border:1px solid var(--line);border-radius:13px;padding:13px;display:flex;justify-content:space-between;align-items:center;gap:8px}.player .name{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.muted{color:var(--muted)}.small{font-size:12px}.hide{display:none!important}
+.question-head{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--muted);font-size:13px}.timer{font-size:25px;font-weight:900;color:var(--gold)}.progress{height:7px;background:#26334a;border-radius:9px;overflow:hidden;margin:12px 0 25px}.progress span{height:100%;display:block;background:linear-gradient(90deg,var(--purple),var(--cyan));width:0;transition:width .2s}
+.question{font-size:clamp(22px,4.2vw,38px);font-weight:800;line-height:1.7;text-align:center;margin:20px auto 28px;max-width:850px}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.answer{padding:18px 15px;border-radius:16px;text-align:center;background:#1a2740;border:1px solid #34445f;font-size:16px;min-height:68px}.answer:hover{border-color:var(--cyan);background:#203450}.answer.selected{background:#164e63;border-color:var(--cyan)}.answer.correct{background:#064e3b;border-color:var(--green)}.answer.wrong{background:#4c1d2b;border-color:var(--red)}
+.feedback{padding:15px;border-radius:14px;background:#0b1220;border:1px solid var(--line);text-align:center;margin-top:18px;color:var(--muted)}
+.qrbox{background:white;border-radius:14px;padding:10px;width:154px;height:154px;margin:12px auto;display:grid;place-items:center}.qrbox img{max-width:100%}
+.leader{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line)}.leader:last-child{border:0}.rank{width:32px;height:32px;border-radius:10px;background:#26334a;display:grid;place-items:center;margin-left:10px;font-weight:900}.leader-left{display:flex;align-items:center}.score{color:var(--cyan);font-weight:900}
+.notice{padding:12px 14px;border-radius:12px;background:#3b2b13;color:#fcd58a;font-size:12px;line-height:1.8;margin-top:15px}
+.footer{text-align:center;color:#65748d;font-size:11px;margin-top:25px}
+@media(max-width:600px){.top{align-items:flex-start}.grid{grid-template-columns:1fr 1fr}.answers{grid-template-columns:1fr}.wrap{padding-top:17px}.panel{border-radius:19px}.roomcode{letter-spacing:5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><div class="logo">⚡</div><div><h1>DARK QUIZ</h1><small>بازی گروهی اطلاعات عمومی</small></div></div>
+    <div class="pill" id="connection">در حال بررسی اتصال...</div>
+  </header>
+
+  <main id="app">
+    <section id="home" class="panel center">
+      <div class="hero">
+        <div class="eyebrow">MULTIPLAYER TRIVIA EXPERIENCE</div>
+        <h2>ذهن‌تو به چالش بکش!</h2>
+        <p>یک اتاق بساز، دوستانت را با کد یا QR دعوت کن و ببین چه کسی سریع‌تر و دقیق‌تر جواب می‌دهد.</p>
+        <button class="btn" id="createBtn">ساخت اتاق بازی</button>
+      </div>
+      <div class="grid">
+        <div class="stat"><b>۸ نفر</b><span>حداکثر بازیکن هم‌زمان</span></div>
+        <div class="stat"><b>۱۰ سؤال</b><span>در هر مسابقه</span></div>
+        <div class="stat"><b>۱۵ ثانیه</b><span>زمان پاسخ‌گویی</span></div>
+        <div class="stat"><b>رایگان</b><span>نسخه آزمایشی</span></div>
+      </div>
+      <div class="notice">برای بازی آنلاین، تلویزیون باید میزبان بماند و اتصال اینترنت داشته باشد. بازیکنان با QR یا کد اتاق از گوشی وارد می‌شوند.</div>
+    </section>
+
+    <section id="lobby" class="panel center hide">
+      <div class="eyebrow">ROOM CREATED</div><h2>اتاق بازی آماده است</h2>
+      <div class="muted small">کد ورود بازیکنان</div><div class="roomcode" id="roomCode">------</div>
+      <div class="qrbox"><div id="qrcode"></div></div>
+      <div class="muted small" id="joinUrl"></div>
+      <h3>بازیکنان حاضر <span id="playerCount" class="muted">0/8</span></h3>
+      <div id="playerList" class="players"></div>
+      <button class="btn green full" id="startBtn" disabled>شروع مسابقه</button>
+      <p class="muted small">با ورود حداقل یک بازیکن، مسابقه را شروع کن.</p>
+    </section>
+
+    <section id="play" class="panel hide">
+      <div class="question-head"><span id="questionNo">سؤال ۱ از ۱۰</span><span class="timer" id="timer">۱۵</span></div>
+      <div class="progress"><span id="progress"></span></div>
+      <div class="question" id="questionText"></div>
+      <div class="answers" id="answerList"></div>
+      <div class="feedback" id="playFeedback">پاسخ خود را انتخاب کن.</div>
+    </section>
+
+    <section id="result" class="panel hide center">
+      <div class="eyebrow">MATCH COMPLETED</div><h2>نتیجه مسابقه</h2>
+      <p class="muted">قهرمان این دور مشخص شد!</p>
+      <div id="leaderboard"></div>
+      <button class="btn green full" id="restartBtn" style="margin-top:20px">مسابقه دوباره</button>
+      <button class="btn secondary full" id="homeBtn" style="margin-top:10px">بازگشت به صفحه اول</button>
+    </section>
+
+    <section id="join" class="panel hide">
+      <div class="center"><div class="eyebrow">JOIN THE GAME</div><h2>ورود به مسابقه</h2><p class="muted">نامت را وارد کن تا به جمع بازیکنان اضافه شوی.</p></div>
+      <div class="field"><label>نام بازیکن</label><input id="playerName" class="input" maxlength="18" placeholder="مثلاً علی"></div>
+      <button id="joinBtn" class="btn full">ورود به اتاق</button>
+      <div id="joinMessage" class="feedback hide"></div>
+    </section>
+
+    <section id="waiting" class="panel center hide">
+      <div class="eyebrow">CONNECTED</div><h2>وارد اتاق شدی!</h2><div class="logo" style="margin:20px auto">✓</div>
+      <p id="waitingText" class="muted">منتظر شروع مسابقه توسط میزبان بمان.</p>
+      <div class="stat"><b id="myName">بازیکن</b><span>بازیکن حاضر</span></div>
+    </section>
+  </main>
+  <div class="footer">DARK QUIZ · نسخه آزمایشی · ساخته‌شده برای GitHub Pages</div>
+</div>
+
+<script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+/* DARK QUIZ - PeerJS P2P edition
+   TV is the host. PeerJS cloud is used only for signaling;
+   game state and answers travel directly between devices via WebRTC.
+*/
+const QUESTIONS = [
+ {q:"بزرگ‌ترین سیاره منظومه شمسی کدام است؟",a:["زمین","مشتری","زحل","نپتون"],c:1},
+ {q:"پایتخت کشور ژاپن کدام شهر است؟",a:["کیوتو","اوساکا","توکیو","ناگویا"],c:2},
+ {q:"کدام گاز بیشترین سهم را در هوای زمین دارد؟",a:["اکسیژن","نیتروژن","کربن دی‌اکسید","هیدروژن"],c:1},
+ {q:"نویسنده کتاب شاهنامه چه کسی است؟",a:["حافظ","سعدی","فردوسی","مولوی"],c:2},
+ {q:"کدام حیوان سریع‌ترین دونده خشکی است؟",a:["شیر","یوزپلنگ","اسب","گرگ"],c:1},
+ {q:"عدد پی تقریباً برابر با کدام گزینه است؟",a:["۲٫۱۴","۳٫۱۴","۳٫۴۱","۴٫۱۳"],c:1},
+ {q:"کدام اقیانوس بزرگ‌تر است؟",a:["اطلس","هند","آرام","منجمد شمالی"],c:2},
+ {q:"کدام فلز در دمای اتاق مایع است؟",a:["آهن","جیوه","مس","آلومینیوم"],c:1},
+ {q:"واحد اندازه‌گیری شدت جریان برق چیست؟",a:["ولت","وات","آمپر","اهم"],c:2},
+ {q:"کدام سیاره به سیاره سرخ معروف است؟",a:["زهره","مریخ","عطارد","اورانوس"],c:1}
+];
+
+const $ = id => document.getElementById(id);
+const sections = ["home","lobby","play","result","join","waiting"];
+const PEER_OPTIONS = {host:"0.peerjs.com",port:443,path:"/",secure:true,debug:1};
+function show(name){sections.forEach(s=>$(s).classList.toggle("hide",s!==name));}
+function setMessage(id,msg){$(id).textContent=msg;$(id).classList.remove("hide");}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function randomRoom(){return String(Math.floor(100000+Math.random()*900000));}
+function makePlayerId(){let id=localStorage.getItem("darkquiz_player_id");if(!id){id="p"+Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("darkquiz_player_id",id);}return id;}
+
+let peer=null, hostPeer=null, playerConn=null, roomCode=null, playerId=null;
+let isHost=false, hostPlayers={}, hostGame={screen:"lobby",index:0,deadline:0}, hostStatus="lobby";
+let playerName="", currentRoom=null, timerLoop=null, advancing=false, localAnswered=false;
+const params=new URLSearchParams(location.search);
+const requestedRoom=(params.get("room")||"").replace(/\D/g,"").slice(0,6);
+const mode=params.get("mode");
+
+function connectionText(text){$("connection").textContent=text;}
+function publicState(){return {status:hostStatus,players:hostPlayers,game:hostGame};}
+function sendToPlayers(message){
+  Object.values(hostConnections).forEach(conn=>{if(conn&&conn.open){try{conn.send(message);}catch(e){}}});
+}
+const hostConnections={};
+function renderPlayers(players){
+  const entries=Object.entries(players||{});
+  $("playerCount").textContent=entries.length+"/8";
+  $("playerList").innerHTML=entries.map(([id,p])=>`<div class="player"><span class="name">👤 ${escapeHtml(p.name||"بازیکن")}</span><span class="small muted">${p.score||0}</span></div>`).join("");
+  $("startBtn").disabled=entries.length===0;
+}
+function renderLeaderboard(players){
+  const list=Object.entries(players||{}).sort((a,b)=>(b[1].score||0)-(a[1].score||0));
+  $("leaderboard").innerHTML=list.map(([id,p],i)=>`<div class="leader"><div class="leader-left"><span class="rank">${i+1}</span><b>${escapeHtml(p.name||"بازیکن")}</b></div><span class="score">${p.score||0} امتیاز</span></div>`).join("")||"هنوز امتیازی ثبت نشده است.";
+}
+function renderQuestion(index,game){
+  const q=QUESTIONS[index];if(!q)return;
+  $("questionNo").textContent=`سؤال ${index+1} از ${QUESTIONS.length}`;
+  $("questionText").textContent=q.q;
+  $("answerList").innerHTML=q.a.map((a,i)=>`<button class="answer" data-choice="${i}">${["الف","ب","ج","د"][i]}. ${escapeHtml(a)}</button>`).join("");
+  $("progress").style.width=((index+1)/QUESTIONS.length*100)+"%";
+  $("playFeedback").textContent=isHost?"پاسخ‌ها از گوشی بازیکنان دریافت می‌شوند.":"پاسخ خود را انتخاب کن.";
+  localAnswered=false;
+  $("answerList").querySelectorAll("button").forEach(btn=>{
+    if(isHost){btn.disabled=true;return;}
+    btn.onclick=()=>submitAnswer(Number(btn.dataset.choice),game);
+  });
+}
+function hostRender(){
+  renderPlayers(hostPlayers);
+  if(hostGame.screen==="question"){
+    const changed=!currentRoom||!currentRoom.game||currentRoom.game.index!==hostGame.index||currentRoom.game.screen!=="question";
+    show("play");if(changed)renderQuestion(hostGame.index,hostGame);
+    if(currentRoom)currentRoom.game=hostGame;
+    startHostTimer(hostGame);
+  }else if(hostGame.screen==="result"){
+    clearInterval(timerLoop);renderLeaderboard(hostPlayers);show("result");
+    if(currentRoom)currentRoom.game=hostGame;
+  }else{
+    show("lobby");if(currentRoom)currentRoom.game=hostGame;
+  }
+}
+function broadcastState(){
+  if(!isHost)return;
+  const state=publicState();
+  sendToPlayers({type:"state",data:state});
+  hostRender();
+}
+
+$("createBtn").onclick=()=>{
+  if(typeof Peer==="undefined"){alert("کتابخانه اتصال بارگذاری نشد. اینترنت را بررسی و صفحه را دوباره باز کن.");return;}
+  $("createBtn").disabled=true;isHost=true;connectionText("در حال ساخت اتاق...");
+  roomCode=randomRoom();
+  try{
+    hostPeer=new Peer("darkquiz-"+roomCode,PEER_OPTIONS);
+    hostPeer.on("open",id=>{
+      peer=hostPeer;hostStatus="lobby";hostPlayers={};hostGame={screen:"lobby",index:0,deadline:0};
+      $("roomCode").textContent=roomCode;
+      const joinLink=location.origin+location.pathname+"?mode=play&room="+roomCode;
+      $("joinUrl").textContent=joinLink;$("qrcode").innerHTML="";
+      if(window.QRCode)new QRCode($("qrcode"),{text:joinLink,width:130,height:130,colorDark:"#080b14",colorLight:"#ffffff"});
+      currentRoom={game:{screen:"lobby",index:-1}};connectionText("میزبان آنلاین است");show("lobby");
+    });
+    hostPeer.on("connection",conn=>{
+      conn.on("data",msg=>handleHostMessage(conn,msg));
+      conn.on("close",()=>{const id=conn.playerId;if(id&&hostConnections[id]===conn)delete hostConnections[id];});
+      conn.on("error",()=>{});
+    });
+    hostPeer.on("error",err=>{
+      console.error(err);connectionText("خطا در اتصال میزبان");
+      if(err.type==="unavailable-id")alert("این کد اتاق قبلاً استفاده شده است. دوباره تلاش کن.");
+      else alert("اتصال میزبان برقرار نشد: "+(err.message||err.type));
+      $("createBtn").disabled=false;
+    });
+    hostPeer.on("disconnected",()=>connectionText("اتصال سیگنال قطع شد"));
+  }catch(e){alert("ساخت اتاق ناموفق بود: "+e.message);$("createBtn").disabled=false;}
+};
+
+function handleHostMessage(conn,msg){
+  if(!msg||typeof msg!=="object")return;
+  if(msg.type==="join"){
+    const id=String(msg.playerId||"").slice(0,80),name=String(msg.name||"بازیکن").trim().slice(0,18)||"بازیکن";
+    if(!id)return;
+    const exists=!!hostPlayers[id];
+    if(hostStatus!=="lobby"&&!exists){conn.send({type:"reject",message:"مسابقه شروع شده و ورود بازیکن جدید بسته است."});return;}
+    if(!exists&&Object.keys(hostPlayers).length>=8){conn.send({type:"reject",message:"ظرفیت اتاق تکمیل است."});return;}
+    if(hostConnections[id]&&hostConnections[id]!==conn){try{hostConnections[id].close();}catch(e){}}
+    conn.playerId=id;hostConnections[id]=conn;
+    hostPlayers[id]=hostPlayers[id]||{name,score:0,joinedAt:Date.now(),answer:null};
+    hostPlayers[id].name=name;
+    conn.send({type:"welcome",playerId:id,name, data:publicState()});
+    broadcastState();
+  }else if(msg.type==="answer"){
+    const id=conn.playerId;
+    if(!id||!hostPlayers[id]||hostStatus!=="playing"||hostGame.screen!=="question")return;
+    const index=Number(msg.index),choice=Number(msg.choice);
+    if(index!==hostGame.index||!Number.isInteger(choice)||choice<0||choice>3||Date.now()>hostGame.deadline||hostPlayers[id].answer)return;
+    hostPlayers[id].answer={index,choice,at:Date.now()};
+    broadcastState();
+  }
+}
+
+$("startBtn").onclick=async()=>{
+  if(!isHost||!Object.keys(hostPlayers).length)return;
+  hostStatus="playing";await launchQuestion(0);
+};
+async function launchQuestion(index){
+  if(index>=QUESTIONS.length){finishGame();return;}
+  advancing=false;
+  Object.values(hostPlayers).forEach(p=>p.answer=null);
+  hostGame={screen:"question",index,deadline:Date.now()+15000};
+  broadcastState();
+}
+function startHostTimer(game){
+  if(!isHost||game.screen!=="question")return;
+  clearInterval(timerLoop);
+  timerLoop=setInterval(()=>{
+    const left=Math.max(0,Math.ceil((game.deadline-Date.now())/1000));
+    $("timer").textContent=left;$("timer").style.color=left<=5?"var(--red)":"var(--gold)";
+    const players=Object.values(hostPlayers);
+    if(left<=0||(players.length&&players.every(p=>p.answer&&p.answer.index===game.index))){
+      clearInterval(timerLoop);advanceQuestion(game.index,game.deadline);
+    }
+  },200);
+}
+async function advanceQuestion(index,deadline){
+  if(advancing)return;advancing=true;
+  const q=QUESTIONS[index],startedAt=deadline-15000;
+  Object.values(hostPlayers).forEach(p=>{
+    const ans=p.answer;
+    if(ans&&ans.index===index&&ans.choice===q.c&&ans.at<=deadline){
+      const remaining=Math.max(0,15000-(ans.at-startedAt));
+      p.score=(p.score||0)+1000+Math.floor(remaining/1000)*50;
+    }
+  });
+  broadcastState();
+  await new Promise(r=>setTimeout(r,1200));
+  await launchQuestion(index+1);
+}
+function finishGame(){
+  clearInterval(timerLoop);hostStatus="finished";
+  hostGame={screen:"result",index:QUESTIONS.length,deadline:0};broadcastState();
+}
+$("restartBtn").onclick=async()=>{
+  if(!isHost)return;
+  Object.values(hostPlayers).forEach(p=>{p.score=0;p.answer=null;});
+  hostStatus="playing";await launchQuestion(0);
+};
+$("homeBtn").onclick=()=>{location.href=location.pathname;};
+
+function submitAnswer(choice,game){
+  if(localAnswered||!playerConn||!playerConn.open)return;
+  localAnswered=true;
+  $("answerList").querySelectorAll("button").forEach(b=>b.disabled=true);
+  $("answerList").querySelectorAll("button")[choice].classList.add("selected");
+  playerConn.send({type:"answer",index:game.index,choice});
+  $("playFeedback").textContent="پاسخت ثبت شد. منتظر بقیه بازیکنان بمان...";
+}
+function updatePlayerGame(game,players,status){
+  if(!game)return;
+  if(game.screen==="question"){
+    const changed=!currentRoom||!currentRoom.game||currentRoom.game.index!==game.index||currentRoom.game.screen!=="question";
+    show("play");if(changed)renderQuestion(game.index,game);
+    if(currentRoom)currentRoom.game=game;
+    const tick=()=>{const left=Math.max(0,Math.ceil((game.deadline-Date.now())/1000));$("timer").textContent=left;$("timer").style.color=left<=5?"var(--red)":"var(--gold)";};
+    tick();clearInterval(timerLoop);timerLoop=setInterval(tick,200);
+  }else if(game.screen==="result"){
+    clearInterval(timerLoop);renderLeaderboard(players||{});show("result");if(currentRoom)currentRoom.game=game;
+  }else{
+    clearInterval(timerLoop);show("waiting");if(currentRoom)currentRoom.game=game;
+  }
+}
+function handlePlayerMessage(msg){
+  if(!msg||typeof msg!=="object")return;
+  if(msg.type==="reject"){
+    if(playerConn)playerConn.close();setMessage("joinMessage",msg.message||"ورود به اتاق ممکن نیست.");return;
+  }
+  if(msg.type==="welcome"){
+    playerName=msg.name||playerName;$("myName").textContent=playerName;
+    currentRoom=msg.data||null;show("waiting");connectionText("به اتاق متصل شدی");
+    if(msg.data)updatePlayerGame(msg.data.game,msg.data.players,msg.data.status);
+  }else if(msg.type==="state"){
+    currentRoom=msg.data||null;
+    if(msg.data)updatePlayerGame(msg.data.game,msg.data.players,msg.data.status);
+  }
+}
+function connectPlayer(name){
+  if(typeof Peer==="undefined"){setMessage("joinMessage","کتابخانه اتصال بارگذاری نشد. اینترنت را بررسی و صفحه را دوباره باز کن.");return;}
+  playerName=name;playerId=makePlayerId();$("joinBtn").disabled=true;connectionText("در حال اتصال به میزبان...");
+  try{
+    peer=new Peer(undefined,PEER_OPTIONS);
+    peer.on("open",()=>{
+      playerConn=peer.connect("darkquiz-"+roomCode,{reliable:true,serialization:"json"});
+      playerConn.on("open",()=>playerConn.send({type:"join",playerId,name:playerName}));
+      playerConn.on("data",handlePlayerMessage);
+      playerConn.on("error",err=>{setMessage("joinMessage","خطا در ارتباط: "+(err.message||"اتصال ناموفق"));$("joinBtn").disabled=false;});
+      playerConn.on("close",()=>{connectionText("ارتباط با میزبان قطع شد");});
+    });
+    peer.on("error",err=>{
+      console.error(err);setMessage("joinMessage",err.type==="peer-unavailable"?"میزبان پیدا نشد؛ مطمئن شو تلویزیون اتاق را ساخته و صفحه‌اش باز است.":"اتصال برقرار نشد: "+(err.message||err.type));
+      $("joinBtn").disabled=false;connectionText("قطع اتصال");
+    });
+  }catch(e){setMessage("joinMessage","خطا در اتصال: "+e.message);$("joinBtn").disabled=false;}
+}
+function connectPlayerEntry(){
+  if(!requestedRoom){show("join");setMessage("joinMessage","کد اتاق در نشانی صفحه وجود ندارد.");return;}
+  roomCode=requestedRoom;show("join");connectionText("آماده ورود به اتاق");
+}
+$("joinBtn").onclick=()=>{
+  const name=$("playerName").value.trim();
+  if(!name){setMessage("joinMessage","لطفاً نامت را وارد کن.");return;}
+  $("joinMessage").classList.add("hide");connectPlayer(name);
+};
+
+if(mode==="play")connectPlayerEntry();
+else{show("home");connectionText("آماده بازی آنلاین");}
+</script>
+</body>
+</html>
