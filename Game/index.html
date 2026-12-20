@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#080b14"><meta name="app-version" content="0.5.4"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
-<title>DARK QUIZ | نسخه 0.5.4</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#080b14"><meta name="app-version" content="0.5.5"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<title>DARK QUIZ | نسخه 0.5.5</title>
 <link rel="preconnect" href="https://0.peerjs.com" crossorigin><link rel="dns-prefetch" href="https://0.peerjs.com">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -55,61 +55,59 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
 
-/* HOST MONITOR RESPONSIVE PACK v0.5.4 */
+/* HOST MONITOR RESPONSIVE PACK v0.5.5 */
 .row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 #game{min-width:0;overflow:hidden}
 #game>.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:10px}
-#game>.row .tag{display:flex;align-items:center;justify-content:center;min-width:0;white-space:normal;text-align:center;line-height:1.55;padding:9px 12px}
-#game .progress{height:9px;margin:16px 0}
-.host-game .wrap{width:min(1440px,96vw);padding:clamp(12px,2.2vw,30px) 0 34px}
-.host-game #game{padding:clamp(14px,2.4vw,34px);border-radius:clamp(16px,2vw,26px)}
-.host-game #game .timer{font-size:clamp(34px,5vw,58px);line-height:1.35;margin:5px auto 12px}
-.host-game .host-dashboard{margin-top:14px;padding:clamp(12px,2vw,24px)}
-.host-game .host-dashboard-head{align-items:center}
-.host-game .host-dashboard-head h2{font-size:clamp(18px,2vw,27px)}
-.host-game .host-live-ranking{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.host-game .live-rankrow{min-width:0;grid-template-columns:clamp(30px,3vw,44px) minmax(0,1fr) auto;gap:8px;padding:clamp(9px,1.1vw,14px)}
-.host-game .live-player{font-size:clamp(13px,1.25vw,17px)}
-.host-game .live-score{font-size:clamp(12px,1.15vw,16px)}
-.host-game #gameMessage{font-size:clamp(12px,1.15vw,15px);margin-bottom:0}
-@media(max-width:900px){
- .host-game .wrap{width:min(100% - 22px,760px)}
- .host-game .host-live-ranking{grid-template-columns:1fr}
-}
+#game>.row .tag{display:flex;align-items:center;justify-content:center;min-width:0;white-space:normal;text-align:center;line-height:1.45;padding:8px 10px}
+#game .progress{height:8px;margin:10px 0}
+.host-game{overflow:hidden}
+.host-game .wrap{width:min(1440px,96vw);height:100dvh;min-height:0;display:flex;flex-direction:column;padding:clamp(8px,1.5vh,18px) 0 8px;overflow:hidden}
+.host-game .top,.host-game .status{flex-shrink:0}
+.host-game .top{margin-bottom:8px}
+.host-game .status{margin:4px 0 8px}
+.host-game footer{display:none}
+.host-game #game{flex:1;min-height:0;max-height:none;display:flex;flex-direction:column;padding:clamp(10px,1.6vw,24px);border-radius:clamp(14px,2vw,24px)}
+.host-game #game .timer{font-size:clamp(28px,4.2vh,52px);line-height:1.1;margin:2px auto 5px;flex-shrink:0}
+.host-game #game>.row{flex-shrink:0;gap:8px}
+.host-game .host-dashboard{margin-top:8px;padding:clamp(8px,1.2vw,16px);flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.host-game .host-dashboard-head{align-items:center;flex-shrink:0;margin-bottom:clamp(5px,1vh,10px)}
+.host-game .host-dashboard-head h2{font-size:clamp(16px,1.8vw,23px);margin-top:3px}
+.host-game .host-live-ranking{display:flex;flex-direction:column;flex:1;min-height:0;gap:var(--rank-gap,6px);overflow:hidden}
+.host-game .live-rankrow{flex:0 0 auto;min-width:0;min-height:0;grid-template-columns:clamp(28px,3vw,40px) minmax(0,1fr) auto;gap:8px;padding-block:var(--rank-pad,6px);padding-inline:clamp(8px,1vw,12px);animation:none;transition:transform .42s cubic-bezier(.2,.8,.2,1),border-color .25s,background .25s;will-change:transform}
+.host-game .live-rank{font-size:clamp(15px,2.1vh,21px);line-height:1.15}
+.host-game .live-player{font-size:clamp(12px,1.7vh,16px);line-height:1.25}
+.host-game .live-score{font-size:clamp(11px,1.55vh,15px);line-height:1.25}
+.host-game .live-rankrow:first-child{border-color:#a88b43;background:linear-gradient(90deg,#2c2618,#111b29);box-shadow:inset 3px 0 0 #c6a45b,0 0 16px #c6a45b12}
+.host-game #gameMessage{font-size:clamp(11px,1.35vh,14px);margin:5px 0 0;min-height:0;flex-shrink:0}
+.host-game .live-empty{padding:10px}
 @media(max-width:600px){
- #game>.row{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ #game>.row{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
  #game>.row #qNumber{grid-column:1/-1}
- .host-game .wrap{width:calc(100% - 16px);padding:10px 0 24px}
- .host-game #game{padding:13px;border-radius:17px}
- .host-game .host-dashboard{padding:11px;margin-top:12px}
- .host-game .host-dashboard-head{flex-direction:row;align-items:center;gap:8px}
- .host-game .host-dashboard-head h2{font-size:17px}
- .host-game .host-dashboard-head .tag{font-size:10px;padding:6px 8px}
- .host-game .live-rankrow{grid-template-columns:32px minmax(0,1fr) auto;padding:9px 10px}
- .host-game .live-rank{font-size:18px}
- .host-game .live-player{font-size:13px}
- .host-game .live-score{font-size:12px}
+ .host-game .wrap{width:calc(100% - 14px)}
+ .host-game #game{padding:10px;border-radius:15px}
+ .host-game .host-dashboard{padding:8px;margin-top:6px}
+ .host-game .host-dashboard-head{flex-direction:row;align-items:center;gap:6px}
+ .host-game .host-dashboard-head h2{font-size:15px}
+ .host-game .host-dashboard-head .tag{font-size:9px;padding:5px 7px}
+ .host-game .live-rankrow{grid-template-columns:28px minmax(0,1fr) auto;gap:6px}
 }
 @media(max-height:520px) and (orientation:landscape){
- .host-game .wrap{width:calc(100% - 24px);padding:8px 0 16px}
- .host-game .top{margin-bottom:8px}
- .host-game .status{margin:5px 0 8px}
- .host-game #game{padding:12px 16px}
- .host-game #game .timer{font-size:30px;margin:0 auto 5px}
- .host-game .host-dashboard{margin-top:8px;padding:9px}
- .host-game .host-dashboard-head{margin-bottom:7px}
- .host-game .host-live-ranking{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
- .host-game .live-rankrow{padding:6px 9px}
- .host-game #game .progress{margin:8px 0}
- .host-game #gameMessage{min-height:18px;margin-top:6px}
+ .host-game .wrap{padding-top:5px;padding-bottom:5px}
+ .host-game .top{margin-bottom:3px}
+ .host-game .status{margin:3px 0 5px}
+ .host-game #game{padding:7px 10px}
+ .host-game #game .timer{font-size:25px;margin:0 auto 2px}
+ .host-game .host-dashboard{margin-top:4px;padding:6px}
+ .host-game .host-dashboard-head{margin-bottom:3px}
+ .host-game #game .progress{margin:5px 0}
+ .host-game #gameMessage{margin-top:3px}
 }
-@media(min-width:1200px) and (min-height:650px){
- .host-game .host-live-ranking{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
+
 
 </style></head>
 <body><main class="wrap">
-<header class="top"><div class="brand"><div class="logo">⚡</div><div><h1>DARK QUIZ</h1><small>بازی گروهی اطلاعات عمومی</small></div></div><div class="version">نسخه 0.5.4</div></header>
+<header class="top"><div class="brand"><div class="logo">⚡</div><div><h1>DARK QUIZ</h1><small>بازی گروهی اطلاعات عمومی</small></div></div><div class="version">نسخه 0.5.5</div></header>
 <div class="status"><span id="statusDot" class="dot"></span><span id="statusText">در حال آماده‌سازی ارتباط سریع...</span></div>
 <section id="home" class="hero"><div class="eyebrow">MULTIPLAYER TRIVIA EXPERIENCE</div><h2>ذهن‌تو به چالش بکش!</h2><div class="category-picker"><label for="categorySelect">انتخاب دسته‌بندی سؤالات</label><select id="categorySelect" class="field"><option value="all">همه دسته‌ها</option><option value="general">اطلاعات عمومی</option><option value="history">تاریخ</option><option value="science">علم و فناوری</option><option value="geography">جغرافیا</option><option value="cinema">سینما و سرگرمی</option><option value="sports">ورزش</option></select><p class="category-hint" id="categoryHint">از تمام دسته‌ها به‌صورت تصادفی سؤال انتخاب می‌شود.</p></div><button id="createBtn">ساخت اتاق بازی</button><div class="stats"><div class="stat"><b>۸</b>حداکثر بازیکن</div><div class="stat"><b>۱۰</b>سؤال مسابقه</div><div class="stat"><b>۱۵</b>ثانیه پاسخ‌گویی</div></div></section>
 <section id="hostRoom" class="panel hidden"><div class="eyebrow">ROOM CREATED</div><h2>اتاق بازی آماده است</h2><p class="center"><span class="tag" id="roomCategory">دسته: همه دسته‌ها</span></p><div class="roomgrid"><div><div class="muted center">کد ورود بازیکنان</div><div class="roomcode" id="roomCode">------</div><div class="center"><span class="tag" id="hostState">در انتظار بازیکن</span></div></div><div><div class="qrbox"><div id="qr" aria-label="کد QR ورود به اتاق"></div></div><p class="small muted center" id="qrStatus">در حال ساخت کد QR...</p></div></div><h3>بازیکنان حاضر <span id="playerCount">0/8</span></h3><div id="players" class="players"><div class="muted small">هنوز بازیکنی وارد نشده است.</div></div><div class="actions"><button id="startBtn" disabled>شروع مسابقه</button><button class="secondary" id="copyBtn">کپی لینک دعوت</button><button class="secondary" id="backBtn">بازگشت</button></div></section>
@@ -117,10 +115,10 @@
 <section id="playerWait" class="panel hidden center"><div class="eyebrow">CONNECTED</div><h2>اتصال برقرار است</h2><div style="font-size:45px;color:var(--green)">✓</div><p class="muted" id="waitText">منتظر شروع مسابقه بمان.</p><span class="tag" id="waitCategory">دسته‌بندی: در انتظار اطلاعات</span></section>
 <section id="game" class="panel hidden"><div class="row"><span class="tag" id="qNumber">سؤال ۱ از ۱۰</span><span class="tag" id="playerGameCategory">دسته‌بندی</span><span class="tag" id="scoreLabel">امتیاز: ۰</span></div><div class="progress"><span id="progressBar"></span></div><div class="timer" id="timer">۱۵</div><section id="hostDashboard" class="host-dashboard hidden"><div class="host-dashboard-head"><div><span class="eyebrow">LIVE LEADERBOARD</span><h2>جدول زنده امتیازات</h2></div><span class="tag" id="hostAnswerCount">۰ از ۰ پاسخ</span></div><div id="hostLiveRanking" class="host-live-ranking"></div></section><div id="playerQuestionArea"><div id="questionText" class="question"></div><div id="answerGrid" class="answers"></div></div><p class="note center" id="gameMessage"></p></section>
 <section id="result" class="panel hidden"><div class="eyebrow">MATCH COMPLETED</div><h2>نتیجه مسابقه</h2><div id="ranking"></div><div class="actions" id="hostResultActions"><button id="publishBtn">ارسال جدول</button><button id="againBtn" class="secondary">مسابقه دوباره</button><button id="homeBtn" class="secondary">بازگشت به صفحه اول</button></div></section>
-<footer class="center note">DARK QUIZ · نسخه 0.5.4</footer></main><div id="toast" class="toast hidden"></div><div id="hostReveal" aria-live="polite"><div class="reveal-card"><div class="reveal-kicker">پاسخ صحیح</div><div id="revealAnswer" class="reveal-answer"></div><div id="revealStats" class="reveal-sub"></div></div></div><canvas id="confettiCanvas" aria-hidden="true"></canvas>
+<footer class="center note">DARK QUIZ · نسخه 0.5.5</footer></main><div id="toast" class="toast hidden"></div><div id="hostReveal" aria-live="polite"><div class="reveal-card"><div class="reveal-kicker">پاسخ صحیح</div><div id="revealAnswer" class="reveal-answer"></div><div id="revealStats" class="reveal-sub"></div></div></div><canvas id="confettiCanvas" aria-hidden="true"></canvas>
 <script>
 (()=>{'use strict';
-const VERSION='0.5.4',MAX_PLAYERS=8,ROUND_SECONDS=15,ROOM_PREFIX='darkquiz-';
+const VERSION='0.5.5',MAX_PLAYERS=8,ROUND_SECONDS=15,ROOM_PREFIX='darkquiz-';
 const $=id=>document.getElementById(id);const screens=['home','hostRoom','join','playerWait','game','result'];
 const questionBank={
  general:[
@@ -260,7 +258,7 @@ const categoryNames={all:'همه دسته‌ها',general:'اطلاعات عمو
 let activeQuestions=[];
 let selectedCategory='all';
 let peer=null,hostConn=null,connections=new Map(),players=new Map(),role='home',room='',hostReady=false,warmPromise=null,warmRoomCode='',game=null,hostTimer=null,playerTimer=null,advanceTimeout=null,answered=false,resultsPublished=false,detectedVersion='',hostMode=false,playerId=sessionStorage.getItem('dq-tab-player-id')||('p'+Math.random().toString(36).slice(2,11));sessionStorage.setItem('dq-tab-player-id',playerId);
-function show(id){screens.forEach(s=>$(s).classList.toggle('hidden',s!==id));role=id;document.body.classList.toggle('host-game',id==='game'&&hostMode);}
+function show(id){screens.forEach(s=>$(s).classList.toggle('hidden',s!==id));role=id;document.body.classList.toggle('host-game',id==='game'&&hostMode);if(id==='game'&&hostMode)requestAnimationFrame(fitHostRanking);}
 function status(msg,type='wait'){$('statusText').textContent=msg;$('statusDot').className='dot '+(type==='ok'?'ok':type==='bad'?'bad':'');}
 function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');clearTimeout(toast.t);toast.t=setTimeout(()=>$('toast').classList.add('hidden'),3200);}
 function cleanPeer(){if(peer){try{peer.destroy()}catch(e){}peer=null}hostConn=null;connections.clear();hostReady=false;}
@@ -334,7 +332,8 @@ function getQuestionPool(){if(selectedCategory==='all')return Object.values(ques
 function startGame(){if(!hostMode||!players.size)return;const pool=getQuestionPool();if(pool.length<10){toast('این دسته برای شروع مسابقه حداقل به ۱۰ سؤال نیاز دارد.');return}activeQuestions=shuffleQuestions(pool).slice(0,10);clearInterval(hostTimer);clearTimeout(advanceTimeout);resultsPublished=false;$('publishBtn').disabled=false;$('publishBtn').textContent='ارسال جدول';game={status:'playing',index:0,answers:{},startedAt:Date.now(),advancePending:false,category:selectedCategory};$('hostDashboard').classList.remove('hidden');$('playerQuestionArea').classList.add('hidden');$('scoreLabel').classList.add('hidden');broadcast({type:'gameStart',total:activeQuestions.length,category:categoryNames[selectedCategory]});showQuestion();}
 function showQuestion(){clearInterval(hostTimer);$('hostReveal').classList.remove('show');if(!game||game.index>=activeQuestions.length){finishGame();return}game.advancePending=false;game.answers={};game.startedAt=Date.now();const q=activeQuestions[game.index];$('qNumber').textContent=`سؤال ${game.index+1} از ${activeQuestions.length}`;$('hostDashboard').classList.remove('hidden');$('playerQuestionArea').classList.add('hidden');$('scoreLabel').classList.add('hidden');$('hostAnswerCount').textContent='۰ از '+players.size+' پاسخ';$('gameMessage').textContent='پاسخ‌ها از گوشی بازیکنان ثبت می‌شوند.';renderHostLiveRanking();$('progressBar').style.width='0%';$('timer').className='timer';show('game');broadcast({type:'question',index:game.index,q:q.q,a:q.a,seconds:ROUND_SECONDS,total:activeQuestions.length});let remain=ROUND_SECONDS;$('timer').textContent=remain;hostTimer=setInterval(()=>{remain--;const t=$('timer');t.textContent=Math.max(0,remain);t.classList.remove('tick');void t.offsetWidth;t.classList.toggle('tick',remain>3);t.classList.toggle('urgent',remain<=5&&remain>0);$('progressBar').style.width=((ROUND_SECONDS-remain)/ROUND_SECONDS*100)+'%';if(remain<=0)advanceQuestion()},1000);}
 
-function renderHostLiveRanking(){const arr=publicPlayers().sort((a,b)=>Number(b.score||0)-Number(a.score||0)||a.name.localeCompare(b.name,'fa'));$('hostLiveRanking').innerHTML=arr.length?arr.map((p,i)=>`<div class="live-rankrow"><span class="live-rank">${['🥇','🥈','🥉'][i]||'🏅'}</span><span class="live-player">${escapeHtml(p.name)}</span><b class="live-score">${Number(p.score||0).toLocaleString('fa-IR')} امتیاز</b></div>`).join(''):'<div class="live-empty">هنوز بازیکنی در مسابقه نیست.</div>';}
+function fitHostRanking(){if(!hostMode||role!=='game')return;const root=$('hostLiveRanking'),dashboard=$('hostDashboard');if(!root||dashboard.classList.contains('hidden'))return;const rows=[...root.querySelectorAll('.live-rankrow')];if(!rows.length)return;const vh=(window.visualViewport&&window.visualViewport.height)||window.innerHeight;const top=root.getBoundingClientRect().top;const available=Math.max(80,root.clientHeight||vh-top-12);const perRow=available/rows.length;const gap=Math.max(1,Math.min(8,perRow*.08));const pad=Math.max(1,Math.min(10,(perRow-25-gap*(rows.length-1)/rows.length)/2));root.style.setProperty('--rank-pad',pad.toFixed(1)+'px');root.style.setProperty('--rank-gap',gap.toFixed(1)+'px');}
+function renderHostLiveRanking(){const root=$('hostLiveRanking');const before=new Map([...root.querySelectorAll('.live-rankrow[data-player-id]')].map(el=>[el.dataset.playerId,el.getBoundingClientRect().top]));const arr=publicPlayers().sort((a,b)=>Number(b.score||0)-Number(a.score||0)||a.name.localeCompare(b.name,'fa'));root.innerHTML=arr.length?arr.map((p,i)=>`<div class="live-rankrow" data-player-id="${escapeHtml(p.id)}"><span class="live-rank">${['🥇','🥈','🥉'][i]||'🏅'}</span><span class="live-player">${escapeHtml(p.name)}</span><b class="live-score">${Number(p.score||0).toLocaleString('fa-IR')} امتیاز</b></div>`).join(''):'<div class="live-empty">هنوز بازیکنی در مسابقه نیست.</div>';const rows=[...root.querySelectorAll('.live-rankrow[data-player-id]')];for(const row of rows){const oldTop=before.get(row.dataset.playerId);if(oldTop===undefined)continue;const delta=oldTop-row.getBoundingClientRect().top;if(Math.abs(delta)>1){row.style.transition='none';row.style.transform=`translateY(${delta}px)`;row.getBoundingClientRect();row.style.transition='transform .42s cubic-bezier(.2,.8,.2,1),border-color .25s,background .25s';row.style.transform='translateY(0)';row.addEventListener('transitionend',()=>{row.style.transition='';row.style.transform='';},{once:true});}}fitHostRanking();}
 function updateHostAnswerCount(){if(!game||game.status!=='playing')return;const count=Object.keys(game.answers).length;$('hostAnswerCount').textContent=count.toLocaleString('fa-IR')+' از '+players.size.toLocaleString('fa-IR')+' پاسخ';$('gameMessage').textContent='در انتظار پاسخ بازیکنان...';renderHostLiveRanking();}
 function advanceQuestion(){if(!game||game.status!=='playing'||game.advancePending)return;game.advancePending=true;clearInterval(hostTimer);const q=activeQuestions[game.index];const correctText=q.a[q.c];const answeredCount=Object.keys(game.answers).length;broadcast({type:'reveal',correct:q.c,players:publicPlayers()});$('gameMessage').textContent='پاسخ صحیح: '+correctText;$('revealAnswer').textContent=correctText;$('revealStats').textContent=answeredCount.toLocaleString('fa-IR')+' نفر از '+players.size.toLocaleString('fa-IR')+' نفر پاسخ دادند';$('hostReveal').classList.add('show');game.index++;clearTimeout(advanceTimeout);advanceTimeout=setTimeout(()=>{ $('hostReveal').classList.remove('show');showQuestion();},1250);}
 
@@ -354,6 +353,7 @@ $('categorySelect').onchange=()=>{selectedCategory=$('categorySelect').value;con
 function launchConfetti(duration=150){const canvas=$('confettiCanvas'),ctx=canvas.getContext('2d');if(!ctx)return;cancelAnimationFrame(confettiFrame);const dpr=Math.min(window.devicePixelRatio||1,2);canvas.width=Math.floor(innerWidth*dpr);canvas.height=Math.floor(innerHeight*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);const colors=['#32d5ed','#8b7cff','#39d98a','#ffc857','#ff667d','#ffffff'];const bits=Array.from({length:Math.min(150,duration)},()=>({x:Math.random()*innerWidth,y:-20-Math.random()*innerHeight*.45,w:4+Math.random()*6,h:5+Math.random()*9,vx:(Math.random()-.5)*3,vy:2+Math.random()*4,rot:Math.random()*6,vr:(Math.random()-.5)*.16,color:colors[Math.floor(Math.random()*colors.length)],life:0}));let frame=0;function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);bits.forEach(b=>{b.x+=b.vx;b.y+=b.vy;b.rot+=b.vr;b.vy+=.025;b.life++;ctx.save();ctx.translate(b.x,b.y);ctx.rotate(b.rot);ctx.fillStyle=b.color;ctx.globalAlpha=Math.max(0,1-b.life/210);ctx.fillRect(-b.w/2,-b.h/2,b.w,b.h);ctx.restore()});frame++;if(frame<210&&bits.some(b=>b.y<innerHeight+30)){confettiFrame=requestAnimationFrame(draw)}else{ctx.clearRect(0,0,innerWidth,innerHeight)}}draw();}
 window.addEventListener('resize',()=>{const c=$('confettiCanvas');if(c){c.width=Math.floor(innerWidth*Math.min(devicePixelRatio||1,2));c.height=Math.floor(innerHeight*Math.min(devicePixelRatio||1,2));}});
 function installVersionChecker(){
+window.addEventListener('resize',()=>requestAnimationFrame(fitHostRanking),{passive:true});window.addEventListener('orientationchange',()=>setTimeout(fitHostRanking,120),{passive:true});if(window.visualViewport)window.visualViewport.addEventListener('resize',()=>requestAnimationFrame(fitHostRanking),{passive:true});
 const params=new URLSearchParams(location.search);if(params.get('v')!==VERSION){params.set('v',VERSION);const u=new URL(location.href);u.search=params.toString();history.replaceState(null,'',u.toString());}
 const banner=document.createElement('div');banner.className='update-banner hidden';banner.id='updateBanner';banner.innerHTML='<span>نسخه جدید بازی آماده است.</span><button type="button" id="updateReloadBtn">بارگذاری نسخه جدید</button>';document.body.appendChild(banner);
 $('updateReloadBtn').onclick=()=>{if(!detectedVersion)return;const u=new URL(location.href);u.searchParams.set('v',detectedVersion);u.searchParams.delete('__dqv');location.replace(u.toString());};
