@@ -110,6 +110,11 @@
             width: 100%; height: 100%; border-radius: 0; object-fit: contain;
         }
         .video-container:fullscreen .player-controls, .video-container:-webkit-full-screen .player-controls { padding: 18px 24px; }
+        /* دکمه شناور پس از ورود به حالت تمام‌صفحه مخفی می‌شود */
+        .video-container:fullscreen .fullscreen-floating,
+        .video-container:-webkit-full-screen .fullscreen-floating {
+            display: none;
+        }
         @media (max-width: 600px) {
             .player-controls { gap: 6px; padding: 8px; }
             .player-controls button { width: 36px; height: 36px; min-width: 36px; }
