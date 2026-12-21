@@ -81,6 +81,27 @@
             background: rgba(0,0,0,.68);
         }
         .center-play.hidden { display: none; }
+        .fullscreen-floating {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            z-index: 6;
+            width: 42px;
+            height: 42px;
+            border: 1px solid rgba(255,255,255,.85);
+            border-radius: 50%;
+            color: #fff;
+            background: rgba(0,0,0,.72);
+            font-size: 21px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .fullscreen-floating:focus {
+            outline: 3px solid #fff;
+            outline-offset: 2px;
+        }
         .video-container:fullscreen, .video-container:-webkit-full-screen {
             width: 100vw; height: 100vh; max-width: none; aspect-ratio: auto;
             border-radius: 0; display: flex; align-items: center; justify-content: center;
@@ -173,6 +194,8 @@
             مرورگر شما از ویدیو پلیر پشتیبانی نمی‌کند.
         </video>
         <button type="button" id="centerPlay" class="center-play" aria-label="پخش و توقف">▶</button>
+        <button type="button" id="fullscreenFloating" class="fullscreen-floating"
+                aria-label="نمایش تمام صفحه" title="تمام صفحه">⛶</button>
         <div class="player-controls" id="playerControls">
             <button type="button" id="playPause" aria-label="پخش یا توقف" title="پخش/توقف">▶</button>
             <span class="player-time" id="currentTime">0:00</span>
@@ -556,6 +579,7 @@
         const currentTimeLabel = document.getElementById('currentTime');
         const durationLabel = document.getElementById('duration');
         const fullscreenBtn = document.getElementById('fullscreenBtn');
+        const fullscreenFloating = document.getElementById('fullscreenFloating');
         let controlsHideTimer = null;
 
         function formatTime(seconds) {
@@ -610,18 +634,32 @@
             }
             showControls();
         });
-        fullscreenBtn.addEventListener('click', async () => {
+        async function toggleFullscreen() {
             try {
                 if (!document.fullscreenElement && !document.webkitFullscreenElement) {
-                    if (playerContainer.requestFullscreen) await playerContainer.requestFullscreen();
-                    else if (playerContainer.webkitRequestFullscreen) playerContainer.webkitRequestFullscreen();
+                    if (playerContainer.requestFullscreen) {
+                        await playerContainer.requestFullscreen();
+                    } else if (playerContainer.webkitRequestFullscreen) {
+                        playerContainer.webkitRequestFullscreen();
+                    } else if (videoPlayer.webkitEnterFullscreen) {
+                        // پشتیبانی از برخی مرورگرهای موبایل و تلویزیون
+                        videoPlayer.webkitEnterFullscreen();
+                    }
                 } else {
-                    if (document.exitFullscreen) await document.exitFullscreen();
-                    else if (document.webkitExitFullscreen) document.webkitExitFullscreen();
+                    if (document.exitFullscreen) {
+                        await document.exitFullscreen();
+                    } else if (document.webkitExitFullscreen) {
+                        document.webkitExitFullscreen();
+                    }
                 }
-            } catch (e) { /* برخی مرورگرهای تلویزیون تمام‌صفحه را محدود می‌کنند */ }
+            } catch (e) {
+                /* برخی مرورگرهای تلویزیون تمام‌صفحه را محدود می‌کنند */
+            }
             showControls();
-        });
+        }
+
+        fullscreenBtn.addEventListener('click', toggleFullscreen);
+        fullscreenFloating.addEventListener('click', toggleFullscreen);
         ['pointermove', 'mousemove', 'touchstart', 'touchmove', 'click', 'focusin'].forEach(eventName => {
             playerContainer.addEventListener(eventName, showControls, { passive: eventName.startsWith('touch') });
         });
