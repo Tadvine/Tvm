@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#080b14"><meta name="app-version" content="0.5.8"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
-<title>DARK QUIZ | نسخه 0.5.8</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#080b14"><meta name="app-version" content="0.5.9"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
+<title>DARK QUIZ | نسخه 0.5.9</title>
 <link rel="preconnect" href="https://0.peerjs.com" crossorigin><link rel="dns-prefetch" href="https://0.peerjs.com">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -106,7 +106,7 @@
 
 
 
-/* CONNECTION STATUS CLARITY v0.5.8 */
+/* CONNECTION STATUS CLARITY v0.5.9 */
 .status-board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch;margin:10px 0 18px}
 .status-item{min-width:0;display:flex;align-items:center;gap:9px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,#111d2d,#0b1421);color:var(--text)}
 .status-item .dot{width:13px;height:13px;flex:0 0 13px;box-shadow:0 0 14px currentColor}
@@ -123,7 +123,7 @@
 @media(max-width:520px){.status-board{grid-template-columns:1fr;gap:7px}.status-item{padding:10px 12px}.join-connection{min-height:125px;margin:16px 0;padding:18px 12px}}
 </style></head>
 <body><main class="wrap">
-<header class="top"><div class="brand"><div class="logo">⚡</div><div><h1>DARK QUIZ</h1><small>بازی گروهی اطلاعات عمومی</small></div></div><div class="version">نسخه 0.5.8</div></header>
+<header class="top"><div class="brand"><div class="logo">⚡</div><div><h1>DARK QUIZ</h1><small>بازی گروهی اطلاعات عمومی</small></div></div><div class="version">نسخه 0.5.9</div></header>
 <div class="status status-board"><div class="status-item"><span id="statusDot" class="dot"></span><span class="status-label">سرور</span><strong id="statusText">در حال آماده‌سازی ارتباط...</strong></div><div class="status-item"><span id="bankDot" class="dot"></span><span class="status-label">بانک سؤال</span><strong id="bankStatusText">در حال بارگذاری...</strong></div></div>
 <section id="home" class="hero"><div class="eyebrow">MULTIPLAYER TRIVIA EXPERIENCE</div><h2>ذهن‌تو به چالش بکش!</h2><div class="category-picker"><label for="categorySelect">انتخاب دسته‌بندی سؤالات</label><select id="categorySelect" class="field"><option value="all">همه دسته‌ها</option><option value="general">اطلاعات عمومی</option><option value="history">تاریخ</option><option value="science">علم و فناوری</option><option value="geography">جغرافیا</option><option value="cinema">سینما و سرگرمی</option><option value="sports">ورزش</option></select><p class="category-hint" id="categoryHint">از تمام دسته‌ها به‌صورت تصادفی سؤال انتخاب می‌شود.</p></div><button id="createBtn">ساخت اتاق بازی</button><div class="stats"><div class="stat"><b>۸</b>حداکثر بازیکن</div><div class="stat"><b>۲۰</b>سؤال مسابقه</div><div class="stat"><b>۱۵</b>ثانیه پاسخ‌گویی</div></div></section>
 <section id="hostRoom" class="panel hidden"><div class="eyebrow">ROOM CREATED</div><h2>اتاق بازی آماده است</h2><p class="center"><span class="tag" id="roomCategory">دسته: همه دسته‌ها</span></p><div class="roomgrid"><div><div class="muted center">کد ورود بازیکنان</div><div class="roomcode" id="roomCode">------</div><div class="center"><span class="tag" id="hostState">در انتظار بازیکن</span></div></div><div><div class="qrbox"><div id="qr" aria-label="کد QR ورود به اتاق"></div></div><p class="small muted center" id="qrStatus">در حال ساخت کد QR...</p></div></div><h3>بازیکنان حاضر <span id="playerCount">0/8</span></h3><div id="players" class="players"><div class="muted small">هنوز بازیکنی وارد نشده است.</div></div><div class="actions"><button id="startBtn" disabled>شروع مسابقه</button><button class="secondary" id="copyBtn">کپی لینک دعوت</button><button class="secondary" id="backBtn">بازگشت</button></div></section>
@@ -131,10 +131,10 @@
 <section id="playerWait" class="panel hidden center"><div class="eyebrow">CONNECTED</div><h2>اتصال برقرار است</h2><div style="font-size:45px;color:var(--green)">✓</div><p class="muted" id="waitText">منتظر شروع مسابقه بمان.</p><span class="tag" id="waitCategory">دسته‌بندی: در انتظار اطلاعات</span></section>
 <section id="game" class="panel hidden"><div class="row"><span class="tag" id="qNumber">سؤال ۱ از ۱۰</span><span class="tag" id="playerGameCategory">دسته‌بندی</span><span class="tag" id="scoreLabel">امتیاز: ۰</span></div><div class="progress"><span id="progressBar"></span></div><div class="timer" id="timer">۱۵</div><section id="hostDashboard" class="host-dashboard hidden"><div class="host-dashboard-head"><div><span class="eyebrow">LIVE LEADERBOARD</span><h2>جدول زنده امتیازات</h2></div><span class="tag" id="hostAnswerCount">۰ از ۰ پاسخ</span></div><div id="hostLiveRanking" class="host-live-ranking"></div></section><div id="playerQuestionArea"><div id="questionText" class="question"></div><div id="answerGrid" class="answers"></div></div><p class="note center" id="gameMessage"></p></section>
 <section id="result" class="panel hidden"><div class="eyebrow">MATCH COMPLETED</div><h2>نتیجه مسابقه</h2><div id="ranking"></div><div class="actions" id="hostResultActions"><button id="publishBtn">ارسال جدول</button><div class="next-match-picker"><label for="nextCategorySelect">دسته‌بندی مسابقه بعدی</label><select id="nextCategorySelect" class="field"><option value="all">همه دسته‌ها</option><option value="general">اطلاعات عمومی</option><option value="history">تاریخ</option><option value="science">علم و فناوری</option><option value="geography">جغرافیا</option><option value="cinema">سینما و سرگرمی</option><option value="sports">ورزش</option></select></div><button id="againBtn" class="secondary">شروع مسابقه بعدی</button><button id="homeBtn" class="secondary">بازگشت به صفحه اول</button></div></section>
-<footer class="center note">DARK QUIZ · نسخه 0.5.8</footer></main><div id="toast" class="toast hidden"></div><div id="hostReveal" aria-live="polite"><div class="reveal-card"><div class="reveal-kicker">پاسخ صحیح</div><div id="revealAnswer" class="reveal-answer"></div><div id="revealStats" class="reveal-sub"></div></div></div><canvas id="confettiCanvas" aria-hidden="true"></canvas>
+<footer class="center note">DARK QUIZ · نسخه 0.5.9</footer></main><div id="toast" class="toast hidden"></div><div id="hostReveal" aria-live="polite"><div class="reveal-card"><div class="reveal-kicker">پاسخ صحیح</div><div id="revealAnswer" class="reveal-answer"></div><div id="revealStats" class="reveal-sub"></div></div></div><canvas id="confettiCanvas" aria-hidden="true"></canvas>
 <script>
 (()=>{'use strict';
-const VERSION='0.5.8',MAX_PLAYERS=8,ROUND_SECONDS=15,QUESTIONS_PER_MATCH=20,ROOM_PREFIX='darkquiz-';
+const VERSION='0.5.9',MAX_PLAYERS=8,ROUND_SECONDS=15,QUESTIONS_PER_MATCH=20,ROOM_PREFIX='darkquiz-';
 const $=id=>document.getElementById(id);const screens=['home','hostRoom','join','playerWait','game','result'];
 let questionBank={};;
 const categoryNames={all:'همه دسته‌ها',general:'اطلاعات عمومی',history:'تاریخ',science:'علم و فناوری',geography:'جغرافیا',cinema:'سینما و سرگرمی',sports:'ورزش'};
