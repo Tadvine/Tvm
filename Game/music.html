@@ -2,7 +2,7 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<title>مسابقه حدس ادامه آهنگ — خودکار</title>
+<title>مسابقه حدس ادامه آهنگ</title>
 <style>
   * { box-sizing: border-box; font-family: Tahoma, sans-serif; }
   body { margin:0; min-height:100vh; background:linear-gradient(135deg,#1e1e2f,#2d1b4e);
@@ -28,7 +28,6 @@
   .progress { height:8px; background:#444; border-radius:4px; overflow:hidden; margin-top:10px; }
   .progress-bar { height:100%; background:#ffd166; width:0%; transition:.1s linear; }
   #status { font-size:13px; color:#ffd166; margin-top:10px; min-height:20px; }
-  .small { font-size:12px; color:#999; margin-top:12px; }
 </style>
 </head>
 <body>
@@ -38,11 +37,10 @@
 
   <div id="startScreen">
     <button id="startBtn">شروع مسابقه</button>
-    <div class="small">فایل song.mp3 باید کنار همین HTML باشه</div>
   </div>
 
   <div id="gameScreen" class="hidden">
-    <div id="status">در حال آماده‌سازی...</div>
+    <div id="status"></div>
     <div id="timer">۱۰</div>
     <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
     <audio id="audio" preload="auto"></audio>
@@ -53,32 +51,64 @@
 </div>
 
 <script>
-/* ============ متن آهنگ (برای ساخت گزینه‌ها) ============ */
-// هر خط = یک «خط» آهنگ. برنامه سعی می‌کنه مرز خطوط رو با سکوت پیدا کنه.
-const LYRICS = [
-  "هر در که زنم صاحب اون خانه تویی تو",
-  "هر جا که روم پرتو کاشانه تویی تو",
-  "در می کده و در که جانانه تویی تو",
-  "مقصود من از کعبه و بت خانه تویی تو",
-  "مقصود تویی کعبه و بت خانه بهانه است",
-  "به جز آنچه تو خواهی من چه باشم",
-  "ز توست ار شادمان و گر حزینم",
-  "تو بودی اول و آخر تو باشی",
-  "تو به کن آخرم از اولینم",
-  "من از عالم تو رو تنها گزینم",
-  "روا داری که من غمگین نشینم",
-  "سیر نمیشوم ز تو ای مه جان فضای من",
-  "جور مکن جفا مکن نیست جفا سزای من",
-  "آمدی خیال تو گفت مرا که غم مخور",
-  "گفتم غم نمیخورم ای غم تو دوای من",
-  "من از عالم تو رو تنها گزینم",
-  "روا داری که من غمگین نشینم"
+/* ============ سوالات (زمان‌ها دستی) ============
+   start = زمان شروع پخش (ثانیه)
+   correct = ایندکس گزینه درست (0 تا 3)
+   توجه: فقط زمان ۴۹ تأیید شده؛ بقیه تقریبی‌اند. */
+const questions = [
+  {
+    start: 24,   // خط «مقصود من از کعبه و بت خانه تویی تو»
+    options: [
+      "مقصود تویی کعبه و بت خانه بهانه است",
+      "در می کده و در که جانانه تویی تو",
+      "هر جا که روم پرتو کاشانه تویی تو",
+      "مقصود من از کعبه و بت خانه تویی تو"
+    ],
+    correct: 0
+  },
+  {
+    start: 49,   // ✅ تأیید شده: «مقصود تویی کعبه و بت خانه بهانه است»
+    options: [
+      "به جز آنچه تو خواهی من چه باشم",
+      "مقصود تویی کعبه و بت خانه بهانه است",
+      "ز توست ار شادمان و گر حزینم",
+      "تو بودی اول و آخر تو باشی"
+    ],
+    correct: 1
+  },
+  {
+    start: 58,   // «به جز آنچه تو خواهی من چه باشم»
+    options: [
+      "تو بودی اول و آخر تو باشی",
+      "ز توست ار شادمان و گر حزینم",
+      "به جز آنچه تو خواهی من چه باشم",
+      "تو به کن آخرم از اولینم"
+    ],
+    correct: 2
+  },
+  {
+    start: 74,   // «تو بودی اول و آخر تو باشی»
+    options: [
+      "تو به کن آخرم از اولینم",
+      "من از عالم تو رو تنها گزینم",
+      "تو بودی اول و آخر تو باشی",
+      "روا داری که من غمگین نشینم"
+    ],
+    correct: 2
+  },
+  {
+    start: 108,  // «سیر نمیشوم ز تو ای مه جان فضای من»
+    options: [
+      "جور مکن جفا مکن نیست جفا سزای من",
+      "آمدی خیال تو گفت مرا که غم مخور",
+      "گفتم غم نمیخورم ای غم تو دوای من",
+      "سیر نمیشوم ز تو ای مه جان فضای من"
+    ],
+    correct: 3
+  }
 ];
 
-/* ============ تنظیمات تشخیص سکوت ============ */
-const SILENCE_THRESHOLD = 0.015; // آستانه سکوت (۰ تا ۱) — اگه خطوط پیدا نشد کم/زیادش کن
-const MIN_SILENCE_MS    = 400;   // حداقل مدت سکوت بین خطوط (میلی‌ثانیه)
-const CLIP_DURATION     = 10;    // طول هر قطعه پخش (ثانیه)
+const CLIP_DURATION = 10;
 
 /* ============ منطق برنامه ============ */
 const startScreen = document.getElementById('startScreen');
@@ -92,113 +122,16 @@ const nextBtn     = document.getElementById('nextBtn');
 const audio       = document.getElementById('audio');
 const statusEl    = document.getElementById('status');
 
-let lineStarts = [];   // زمان شروع هر خط (ثانیه)
-let questions  = [];   // سوالات ساخته‌شده
-let currentQ   = 0;
+let currentQ = 0;
 let timerInterval = null;
 
-startBtn.onclick = async () => {
+startBtn.onclick = () => {
   startScreen.classList.add('hidden');
   gameScreen.classList.remove('hidden');
-  statusEl.textContent = 'در حال تحلیل فایل صوتی...';
-
-  try {
-    const buffer = await loadAudioBuffer('song.mp3');
-    lineStarts = detectLineStarts(buffer);
-    statusEl.textContent = `✅ ${lineStarts.length} خط تشخیص داده شد`;
-    questions = buildQuestions(lineStarts);
-    currentQ = 0;
-    setTimeout(playQuestion, 600);
-  } catch (err) {
-    console.error(err);
-    statusEl.textContent = '⚠️ فایل صوتی پیدا/خوانده نشد: ' + err.message;
-  }
+  currentQ = 0;
+  playQuestion();
 };
 
-/* بارگذاری فایل صوتی به صورت ArrayBuffer و دیکود با Web Audio */
-async function loadAudioBuffer(url) {
-  const res = await fetch(url);
-  if (!res.ok) throw new Error('HTTP ' + res.status);
-  const arr = await res.arrayBuffer();
-  const ctx = new (window.AudioContext || window.webkitAudioContext)();
-  return await ctx.decodeAudioData(arr);
-}
-
-/* پیدا کردن زمان شروع خطوط با تشخیص سکوت */
-function detectLineStarts(buffer) {
-  const data = buffer.getChannelData(0); // مونو
-  const sr = buffer.sampleRate;
-  const win = Math.floor(sr * 0.02);     // پنجره ۲۰ms
-  const starts = [0];                    // خط اول از صفر
-  let silenceStart = null;
-
-  for (let i = 0; i < data.length; i += win) {
-    let sum = 0;
-    for (let j = i; j < Math.min(i + win, data.length); j++) {
-      sum += data[j] * data[j];
-    }
-    const rms = Math.sqrt(sum / win);
-
-    if (rms < SILENCE_THRESHOLD) {
-      if (silenceStart === null) silenceStart = i / sr;
-    } else {
-      if (silenceStart !== null) {
-        const silenceDur = (i / sr) - silenceStart;
-        if (silenceDur >= MIN_SILENCE_MS / 1000) {
-          // پایان سکوت = شروع خط جدید
-          const t = i / sr;
-          if (t - starts[starts.length - 1] > 2) starts.push(t);
-        }
-        silenceStart = null;
-      }
-    }
-  }
-  // اگه خطوط کم پیدا شد، به تعداد lyrics خط بساز
-  if (starts.length < LYRICS.length) {
-    const dur = buffer.duration / LYRICS.length;
-    starts.length = 0;
-    for (let k = 0; k < LYRICS.length; k++) starts.push(k * dur);
-  }
-  return starts;
-}
-
-/* ساخت سوالات: هر سوال = یک خط + ۳ گزینه غلط از خطوط دیگه */
-function buildQuestions(starts) {
-  const qs = [];
-  const count = Math.min(LYRICS.length, starts.length);
-  for (let i = 0; i < count; i++) {
-    const correct = LYRICS[i];
-    // گزینه‌های غلط: ۳ خط دیگه (با قافیه مشابه در صورت امکان)
-    const distractors = pickDistractors(LYRICS, i);
-    const options = shuffle([correct, ...distractors]);
-    qs.push({
-      start: starts[i],
-      options,
-      correct: options.indexOf(correct)
-    });
-  }
-  return qs;
-}
-
-function pickDistractors(lyrics, idx) {
-  const correct = lyrics[idx];
-  const lastWord = correct.split(' ').slice(-1)[0];
-  // اول خطوطی که آخرین کلمه‌شون هم‌قافیه‌ست
-  const sameRhyme = lyrics.filter((l, i) => i !== idx && l.split(' ').slice(-1)[0] === lastWord);
-  const others = lyrics.filter((l, i) => i !== idx && l.split(' ').slice(-1)[0] !== lastWord);
-  const pool = shuffle([...sameRhyme, ...others]);
-  return pool.slice(0, 3);
-}
-
-function shuffle(a) {
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
-}
-
-/* پخش سوال */
 function playQuestion() {
   const q = questions[currentQ];
   statusEl.textContent = `سوال ${currentQ + 1} از ${questions.length}`;
@@ -208,7 +141,10 @@ function playQuestion() {
 
   audio.src = 'song.mp3';
   audio.currentTime = q.start;
-  audio.play().catch(() => {});
+  audio.play().catch(err => {
+    statusEl.textContent = '⚠️ فایل صوتی پیدا نشد. song.mp3 رو کنار HTML بذار.';
+    console.error(err);
+  });
 
   let remaining = CLIP_DURATION;
   timerEl.textContent = toPersian(remaining);
@@ -251,6 +187,7 @@ function selectAnswer(idx, q) {
     feedbackEl.textContent = '❌ اشتباه بود!';
     feedbackEl.style.color = '#ef476f';
   }
+  // ادامه آهنگ پخش بشه
   audio.currentTime = q.start + CLIP_DURATION;
   audio.play().catch(() => {});
 
