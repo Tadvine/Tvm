@@ -1,56 +1,267 @@
 {
-  "version": "0.1.1",
-  "description": "بانک مستقل تصاویر آزمایشی PIXEL HUNT. این بانک برای تست اولیه بازی ساخته شده است؛ تصاویر فعلی تولیدشده با هوش مصنوعی هستند و بانک بازیگران سینمای ایران هنوز باید با عکس‌های واقعی و دارای مجوز تکمیل شود.",
+  "version": "0.2.0",
+  "description": "بانک مستقل تصاویر PIXEL HUNT. این نسخه روی عکس‌های واقعی و لینک مستقیم تصویر تمرکز دارد. دسترسی لینک‌ها از داخل ایران هنوز نیازمند آزمایش با اینترنت اپراتورهای ایران است.",
   "categories": {
     "actors": "بازیگران سینمای ایران",
     "animals": "حیوانات",
     "places": "مکان‌های معروف ایران",
     "objects": "اشیای روزمره"
   },
+  "imageMode": "remote-url",
   "images": [
+    {
+      "id": "actor-arman-darvish",
+      "category": "actors",
+      "answer": "آرمان درویش",
+      "aliases": [
+        "آرمان درویش"
+      ],
+      "difficulty": "medium",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Arman_Darvish.jpg",
+      "source": "Mehr News Agency / Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Arman_Darvish.jpg",
+      "license": "CC BY 4.0",
+      "credit": "Samira Sadrnejad / Mehr News Agency"
+    },
+    {
+      "id": "actor-javad-ezzati",
+      "category": "actors",
+      "answer": "جواد عزتی",
+      "aliases": [
+        "جواد عزتی",
+        "محمدجواد عزتی"
+      ],
+      "difficulty": "easy",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Javad_Ezzati.jpg",
+      "source": "Mehr News Agency / Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Javad_Ezzati.jpg",
+      "license": "CC BY 4.0",
+      "credit": "Ali Haddadi Asl / Mehr News Agency"
+    },
+    {
+      "id": "actor-navid-mohammadzadeh",
+      "category": "actors",
+      "answer": "نوید محمدزاده",
+      "aliases": [
+        "نوید محمدزاده"
+      ],
+      "difficulty": "easy",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Navid_Mohammadzadeh_13970928.jpg",
+      "source": "Fars News / Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Navid_Mohammadzadeh_13970928.jpg",
+      "license": "CC BY 4.0",
+      "credit": "Mehdi Marizad / Fars Media Corporation"
+    },
+    {
+      "id": "actor-parviz-parastui",
+      "category": "actors",
+      "answer": "پرویز پرستویی",
+      "aliases": [
+        "پرویز پرستویی"
+      ],
+      "difficulty": "easy",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Parviz_Parastui_1405.png",
+      "source": "Tasnim News Agency / Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Parviz_Parastui_1405.png",
+      "license": "CC BY 4.0",
+      "credit": "Masoud Shahrestani / Tasnim News Agency"
+    },
+    {
+      "id": "actor-taraneh-alidoosti",
+      "category": "actors",
+      "answer": "ترانه علیدوستی",
+      "aliases": [
+        "ترانه علیدوستی"
+      ],
+      "difficulty": "medium",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Taraneh_Alidoosti_IMAGE635254244612958258.jpg",
+      "source": "Nasim Online / Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Taraneh_Alidoosti_IMAGE635254244612958258.jpg",
+      "license": "CC BY 4.0",
+      "credit": "Mahdi Aziminejad / Nasim Online"
+    },
+    {
+      "id": "actor-leila-hatami",
+      "category": "actors",
+      "answer": "لیلا حاتمی",
+      "aliases": [
+        "لیلا حاتمی"
+      ],
+      "difficulty": "medium",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Leila_Hatami_13921211230301435.jpg",
+      "source": "Fars News / Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Leila_Hatami_13921211230301435.jpg",
+      "license": "CC BY 4.0",
+      "credit": "Sina Shiri / Fars Media Corporation"
+    },
     {
       "id": "animal-cat",
       "category": "animals",
       "answer": "گربه",
       "aliases": [
-        "گربهٔ پرشین"
+        "گربه خانگی",
+        "پیشی"
       ],
       "difficulty": "easy",
-      "image": "database/images/animals/animal-cat.webp",
-      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+      "image": "https://images.pexels.com/photos/11840636/pexels-photo-11840636.jpeg?cs=srgb&dl=pexels-artsqb-11840636.jpg&fm=jpg",
+      "source": "Pexels",
+      "sourcePage": "https://www.pexels.com/photo/cat-in-close-up-photography-11840636/",
+      "license": "Pexels License",
+      "credit": "Artyom Saqib"
     },
     {
-      "id": "animal-fox",
+      "id": "animal-ginger-cat",
       "category": "animals",
-      "answer": "روباه",
+      "answer": "گربه نارنجی",
       "aliases": [
-        "روباه"
+        "گربه زرد",
+        "گربه حنایی"
       ],
       "difficulty": "medium",
-      "image": "database/images/animals/animal-fox.webp",
-      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+      "image": "https://cdn.pixabay.com/photo/2014/03/05/17/04/cat-280217_1280.jpg",
+      "source": "Pixabay",
+      "sourcePage": "https://pixabay.com/photos/cat-portrait-close-up-280217/",
+      "license": "Pixabay Content License",
+      "credit": "Kapa65"
     },
     {
-      "id": "place-azadi",
-      "category": "places",
-      "answer": "برج آزادی",
+      "id": "animal-lion",
+      "category": "animals",
+      "answer": "شیر",
       "aliases": [
-        "برج آزادی تهران"
+        "شیر نر"
       ],
       "difficulty": "easy",
-      "image": "database/images/places/place-azadi.webp",
-      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+      "image": "https://images.unsplash.com/photo-1614070660963-80cc4df4bedd?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=1600",
+      "source": "Unsplash",
+      "sourcePage": "https://unsplash.com/photos/lion-in-close-up-photography-ugJ2oTXP5D0",
+      "license": "Unsplash License",
+      "credit": "Süheyl Burak"
+    },
+    {
+      "id": "animal-deer",
+      "category": "animals",
+      "answer": "گوزن",
+      "aliases": [
+        "آهو",
+        "گوزن ماده"
+      ],
+      "difficulty": "medium",
+      "image": "https://images.unsplash.com/photo-1517714948803-70e679aad1a3?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600",
+      "source": "Unsplash",
+      "sourcePage": "https://unsplash.com/photos/brown-deer-in-selective-focus-photography-636be5vVghQ",
+      "license": "Unsplash License",
+      "credit": "Unsplash photographer"
+    },
+    {
+      "id": "animal-wolf",
+      "category": "animals",
+      "answer": "گرگ",
+      "aliases": [
+        "گرگ خاکستری"
+      ],
+      "difficulty": "medium",
+      "image": "https://content.nationalgeographic.com.es/medio/2022/06/30/imagen-de-un-lobo-gris-canis-lupus_24af2305_800x800.jpeg",
+      "source": "National Geographic España",
+      "sourcePage": "https://www.nationalgeographic.com.es/autores/j-m-sadurni_1267",
+      "license": "نیازمند بررسی مجوز استفاده مجدد",
+      "credit": "J. M. Sadurní"
+    },
+    {
+      "id": "animal-eagle",
+      "category": "animals",
+      "answer": "عقاب",
+      "aliases": [
+        "عقاب سرسفید"
+      ],
+      "difficulty": "medium",
+      "image": "https://raptor.umn.edu/sites/raptor.umn.edu/files/2020-03/Bald%20eagle%20-%20Adult.jpg",
+      "source": "The Raptor Center, University of Minnesota",
+      "sourcePage": "https://raptor.umn.edu/about-raptors/raptors-north-america/bald-eagle",
+      "license": "نیازمند بررسی مجوز استفاده مجدد",
+      "credit": "The Raptor Center"
     },
     {
       "id": "place-persepolis",
       "category": "places",
       "answer": "تخت جمشید",
       "aliases": [
-        "تخت جمشید"
+        "پرسپولیس",
+        "پارسه"
+      ],
+      "difficulty": "easy",
+      "image": "https://www.tirawa.com/upload/blog/Inspirations/Iran%20-%20Nos%20voyages%20en%20Iran/Persepolis.jpg",
+      "source": "Tirawa",
+      "sourcePage": "https://horizon.tirawa.com/article/liran-pays-aux-tresors-insoupconnes",
+      "license": "نیازمند بررسی مجوز استفاده مجدد"
+    },
+    {
+      "id": "place-azadi",
+      "category": "places",
+      "answer": "برج آزادی",
+      "aliases": [
+        "برج شهیاد",
+        "برج آزادی تهران"
+      ],
+      "difficulty": "easy",
+      "image": "https://i.insider.com/533ed60deab8eaa65c52bb96?auto=webp&format=jpeg&width=1000",
+      "source": "Business Insider",
+      "sourcePage": "https://www.businessinsider.com/beautiful-tourist-attractions-in-iran-2014-4",
+      "license": "نیازمند بررسی مجوز استفاده مجدد"
+    },
+    {
+      "id": "place-khaju-bridge",
+      "category": "places",
+      "answer": "پل خواجو",
+      "aliases": [
+        "پل خواجو اصفهان"
       ],
       "difficulty": "medium",
-      "image": "database/images/places/place-persepolis.webp",
-      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+      "image": "https://media.admiddleeast.com/photos/66e1a987534d491b1d01c7a6/master/w_1024%2Cc_limit/Khaju%2520Bridge.jpg",
+      "source": "AD Middle East",
+      "sourcePage": "https://www.admiddleeast.com/gallery/the-most-advanced-bridges-in-the-world",
+      "license": "نیازمند بررسی مجوز استفاده مجدد"
+    },
+    {
+      "id": "place-naqsh-jahan",
+      "category": "places",
+      "answer": "میدان نقش جهان",
+      "aliases": [
+        "میدان امام",
+        "میدان نقش جهان اصفهان"
+      ],
+      "difficulty": "medium",
+      "image": "https://www.synotrip.com/sites/default/files/243641/naqsh-e-jahan-square-1024x539.jpg",
+      "source": "Synotrip",
+      "sourcePage": "https://www.synotrip.com/photos/iran/rezakou/yi-lang-dao-you-yi-lang-jiao-ke-wen-zu-zhi-shi-jie-wen-hua-yi-chan-iran-unesco",
+      "license": "نیازمند بررسی مجوز استفاده مجدد"
+    },
+    {
+      "id": "place-milad-tower",
+      "category": "places",
+      "answer": "برج میلاد",
+      "aliases": [
+        "برج میلاد تهران"
+      ],
+      "difficulty": "easy",
+      "image": "https://www.irannegintravel.com/uploads/Highlights/Milad%20Tower/Main.jpg",
+      "source": "Iran Negin Travel",
+      "sourcePage": "https://www.irannegintravel.com/filter-highlights?city=64",
+      "license": "نیازمند بررسی مجوز استفاده مجدد"
+    },
+    {
+      "id": "object-copper-kettle",
+      "category": "objects",
+      "answer": "کتری مسی",
+      "aliases": [
+        "کتری مسی",
+        "کتری"
+      ],
+      "difficulty": "medium",
+      "image": "https://i.ebayimg.com/images/g/QVgAAOSwWJ5fIRix/s-l1200.jpg",
+      "source": "eBay listing image",
+      "sourcePage": "https://www.ebay.com/itm/335533218902",
+      "license": "نیازمند بررسی مجوز استفاده مجدد"
     },
     {
       "id": "object-bicycle",
@@ -60,24 +271,57 @@
         "دوچرخه"
       ],
       "difficulty": "easy",
-      "image": "database/images/objects/object-bicycle.webp",
-      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+      "image": "https://framerusercontent.com/images/nVAF38ScmAJjOXPSNjYsOlxzfI.jpg?height=2160&scale-down-to=2048&width=3840",
+      "source": "Rosendal Cykel",
+      "sourcePage": "https://www.rosendalcykel.se/",
+      "license": "نیازمند بررسی مجوز استفاده مجدد"
     },
     {
-      "id": "object-teapot",
+      "id": "object-camera",
       "category": "objects",
-      "answer": "قوری مسی",
+      "answer": "دوربین عکاسی",
       "aliases": [
-        "قوری"
+        "دوربین",
+        "دوربین عکاسی"
+      ],
+      "difficulty": "easy",
+      "image": "https://www.analogsenses.com/assets/images/flickr/20187742389_043553d91a_o.jpg",
+      "source": "Analog Senses",
+      "sourcePage": "https://www.analogsenses.com/2015/08/07/product-photography-on-the-cheap-creating-a-studio-like-environment-at-home/",
+      "license": "نیازمند بررسی مجوز استفاده مجدد"
+    },
+    {
+      "id": "object-guitar",
+      "category": "objects",
+      "answer": "گیتار",
+      "aliases": [
+        "گیتار آکوستیک"
       ],
       "difficulty": "medium",
-      "image": "database/images/objects/object-teapot.webp",
-      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+      "image": "https://cdn.shopify.com/s/files/1/0568/3150/8503/files/2017D-18Authemtic1939.jpg",
+      "source": "Studio 1 Vintage",
+      "sourcePage": "https://studio1-vintage.com/zh-cn/blogs/news/refreshed-martin-acoustic-guitars",
+      "license": "نیازمند بررسی مجوز استفاده مجدد"
+    },
+    {
+      "id": "object-lantern",
+      "category": "objects",
+      "answer": "فانوس",
+      "aliases": [
+        "فانوس قدیمی",
+        "چراغ فانوسی"
+      ],
+      "difficulty": "medium",
+      "image": "https://thehome.ae/wp-content/uploads/2024/12/ADRO-METAL-LANTERN-GOLD-17X12X26-4.jpg",
+      "source": "THE HOME UAE",
+      "sourcePage": "https://thehome.ae/product/adro-metal-lantern-26-cm/",
+      "license": "نیازمند بررسی مجوز استفاده مجدد"
     }
   ],
   "notes": [
-    "تصاویر آزمایشی و موقت هستند.",
-    "دسته بازیگران عمداً خالی مانده تا تصویر ساختگی به‌عنوان بازیگر واقعی معرفی نشود.",
-    "برای افزودن تصویر، فایل WebP را در پوشه دسته مربوط قرار دهید و یک رکورد مشابه به آرایه images اضافه کنید."
+    "تمام آدرس‌های image لینک مستقیم تصویر هستند و بازی بدون تغییر سورس آن‌ها را از database.json می‌خواند.",
+    "شش تصویر بازیگر با نام واقعی و منبع مشخص انتخاب شده‌اند؛ لینک‌های بازیگران روی دامنه upload.wikimedia.org هستند و ممکن است در ایران فیلتر باشند.",
+    "مجوز تصاویر با برچسب نیازمند بررسی مجوز استفاده مجدد برای انتشار عمومی/تجاری تأیید نشده است.",
+    "دسترسی واقعی از داخل ایران فقط با آزمایش روی اینترنت اپراتورهای ایران قابل تأیید است."
   ]
 }
