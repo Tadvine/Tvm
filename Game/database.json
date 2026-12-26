@@ -1,13 +1,15 @@
 {
-  "version": "0.2.0",
-  "description": "بانک مستقل تصاویر PIXEL HUNT. این نسخه روی عکس‌های واقعی و لینک مستقیم تصویر تمرکز دارد. دسترسی لینک‌ها از داخل ایران هنوز نیازمند آزمایش با اینترنت اپراتورهای ایران است.",
+  "version": "0.2.3",
+  "description": "بانک مستقل تصاویر PIXEL HUNT؛ تمام تصاویر از Wikimedia Commons هستند. عکس‌های حیوانات تک‌سوژه‌ای انتخاب شده‌اند. آدرس تصویر از Special:FilePath و صفحه منبع و مجوز برای انتساب ثبت شده است.",
+  "imageMode": "remote-url",
+  "sourcePolicy": "Wikimedia Commons only",
   "categories": {
     "actors": "بازیگران سینمای ایران",
     "animals": "حیوانات",
     "places": "مکان‌های معروف ایران",
     "objects": "اشیای روزمره"
   },
-  "imageMode": "remote-url",
+  "totalImages": 21,
   "images": [
     {
       "id": "actor-arman-darvish",
@@ -18,10 +20,11 @@
       ],
       "difficulty": "medium",
       "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Arman_Darvish.jpg",
-      "source": "Mehr News Agency / Wikimedia Commons",
+      "source": "Wikimedia Commons",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Arman_Darvish.jpg",
       "license": "CC BY 4.0",
-      "credit": "Samira Sadrnejad / Mehr News Agency"
+      "credit": "Samira Sadrnejad / Mehr News Agency",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "id": "actor-javad-ezzati",
@@ -33,10 +36,11 @@
       ],
       "difficulty": "easy",
       "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Javad_Ezzati.jpg",
-      "source": "Mehr News Agency / Wikimedia Commons",
+      "source": "Wikimedia Commons",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Javad_Ezzati.jpg",
       "license": "CC BY 4.0",
-      "credit": "Ali Haddadi Asl / Mehr News Agency"
+      "credit": "Ali Haddadi Asl / Mehr News Agency",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "id": "actor-navid-mohammadzadeh",
@@ -47,10 +51,11 @@
       ],
       "difficulty": "easy",
       "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Navid_Mohammadzadeh_13970928.jpg",
-      "source": "Fars News / Wikimedia Commons",
+      "source": "Wikimedia Commons",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Navid_Mohammadzadeh_13970928.jpg",
       "license": "CC BY 4.0",
-      "credit": "Mehdi Marizad / Fars Media Corporation"
+      "credit": "Mehdi Marizad / Fars Media Corporation",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "id": "actor-parviz-parastui",
@@ -61,10 +66,11 @@
       ],
       "difficulty": "easy",
       "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Parviz_Parastui_1405.png",
-      "source": "Tasnim News Agency / Wikimedia Commons",
+      "source": "Wikimedia Commons",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Parviz_Parastui_1405.png",
       "license": "CC BY 4.0",
-      "credit": "Masoud Shahrestani / Tasnim News Agency"
+      "credit": "Masoud Shahrestani / Tasnim News Agency",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "id": "actor-taraneh-alidoosti",
@@ -75,10 +81,11 @@
       ],
       "difficulty": "medium",
       "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Taraneh_Alidoosti_IMAGE635254244612958258.jpg",
-      "source": "Nasim Online / Wikimedia Commons",
+      "source": "Wikimedia Commons",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Taraneh_Alidoosti_IMAGE635254244612958258.jpg",
       "license": "CC BY 4.0",
-      "credit": "Mahdi Aziminejad / Nasim Online"
+      "credit": "Mahdi Aziminejad / Nasim Online",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "id": "actor-leila-hatami",
@@ -89,179 +96,187 @@
       ],
       "difficulty": "medium",
       "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Leila_Hatami_13921211230301435.jpg",
-      "source": "Fars News / Wikimedia Commons",
+      "source": "Wikimedia Commons",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Leila_Hatami_13921211230301435.jpg",
       "license": "CC BY 4.0",
-      "credit": "Sina Shiri / Fars Media Corporation"
+      "credit": "Sina Shiri / Fars Media Corporation",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
-      "id": "animal-cat",
+      "id": "animal-persian-cat",
       "category": "animals",
       "answer": "گربه",
       "aliases": [
-        "گربه خانگی",
-        "پیشی"
+        "گربه",
+        "گربه ایرانی",
+        "گربه پرشین"
       ],
       "difficulty": "easy",
-      "image": "https://images.pexels.com/photos/11840636/pexels-photo-11840636.jpeg?cs=srgb&dl=pexels-artsqb-11840636.jpg&fm=jpg",
-      "source": "Pexels",
-      "sourcePage": "https://www.pexels.com/photo/cat-in-close-up-photography-11840636/",
-      "license": "Pexels License",
-      "credit": "Artyom Saqib"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Persian_c.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Persian_c.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "AmirSoleimani",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
-      "id": "animal-ginger-cat",
+      "id": "animal-iranian-cheetah",
       "category": "animals",
-      "answer": "گربه نارنجی",
+      "answer": "یوزپلنگ",
       "aliases": [
-        "گربه زرد",
-        "گربه حنایی"
+        "یوزپلنگ",
+        "یوزپلنگ آسیایی",
+        "یوز ایرانی"
+      ],
+      "difficulty": "hard",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kooshki%20%28Iranian%20Cheetah%29%2003.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kooshki_(Iranian_Cheetah)_03.jpg",
+      "license": "CC BY 4.0",
+      "credit": "Erfan Kouchari / Tasnim News Agency",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "animal-fox",
+      "category": "animals",
+      "answer": "روباه",
+      "aliases": [
+        "روباه",
+        "روباه قرمز"
       ],
       "difficulty": "medium",
-      "image": "https://cdn.pixabay.com/photo/2014/03/05/17/04/cat-280217_1280.jpg",
-      "source": "Pixabay",
-      "sourcePage": "https://pixabay.com/photos/cat-portrait-close-up-280217/",
-      "license": "Pixabay Content License",
-      "credit": "Kapa65"
-    },
-    {
-      "id": "animal-lion",
-      "category": "animals",
-      "answer": "شیر",
-      "aliases": [
-        "شیر نر"
-      ],
-      "difficulty": "easy",
-      "image": "https://images.unsplash.com/photo-1614070660963-80cc4df4bedd?auto=format&fit=crop&fm=jpg&ixid=NHwxMjA3fDA%3D&ixlib=rb-4.1.0&q=60&w=1600",
-      "source": "Unsplash",
-      "sourcePage": "https://unsplash.com/photos/lion-in-close-up-photography-ugJ2oTXP5D0",
-      "license": "Unsplash License",
-      "credit": "Süheyl Burak"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fox%20in%20the%20zoo.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Fox_in_the_zoo.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "MarwanAndrew",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "id": "animal-deer",
       "category": "animals",
       "answer": "گوزن",
       "aliases": [
-        "آهو",
-        "گوزن ماده"
+        "گوزن",
+        "آهو"
       ],
       "difficulty": "medium",
-      "image": "https://images.unsplash.com/photo-1517714948803-70e679aad1a3?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=1600",
-      "source": "Unsplash",
-      "sourcePage": "https://unsplash.com/photos/brown-deer-in-selective-focus-photography-636be5vVghQ",
-      "license": "Unsplash License",
-      "credit": "Unsplash photographer"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/White-tailed%20Deer%20Doe.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:White-tailed_Deer_Doe.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Quist",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "id": "animal-wolf",
       "category": "animals",
       "answer": "گرگ",
       "aliases": [
-        "گرگ خاکستری"
+        "گرگ"
       ],
       "difficulty": "medium",
-      "image": "https://content.nationalgeographic.com.es/medio/2022/06/30/imagen-de-un-lobo-gris-canis-lupus_24af2305_800x800.jpeg",
-      "source": "National Geographic España",
-      "sourcePage": "https://www.nationalgeographic.com.es/autores/j-m-sadurni_1267",
-      "license": "نیازمند بررسی مجوز استفاده مجدد",
-      "credit": "J. M. Sadurní"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Howling%20wolf%201.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Howling_wolf_1.jpg",
+      "license": "CC BY 4.0",
+      "credit": "Kikimora mashenka",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
       "id": "animal-eagle",
       "category": "animals",
       "answer": "عقاب",
       "aliases": [
-        "عقاب سرسفید"
+        "عقاب"
       ],
       "difficulty": "medium",
-      "image": "https://raptor.umn.edu/sites/raptor.umn.edu/files/2020-03/Bald%20eagle%20-%20Adult.jpg",
-      "source": "The Raptor Center, University of Minnesota",
-      "sourcePage": "https://raptor.umn.edu/about-raptors/raptors-north-america/bald-eagle",
-      "license": "نیازمند بررسی مجوز استفاده مجدد",
-      "credit": "The Raptor Center"
-    },
-    {
-      "id": "place-persepolis",
-      "category": "places",
-      "answer": "تخت جمشید",
-      "aliases": [
-        "پرسپولیس",
-        "پارسه"
-      ],
-      "difficulty": "easy",
-      "image": "https://www.tirawa.com/upload/blog/Inspirations/Iran%20-%20Nos%20voyages%20en%20Iran/Persepolis.jpg",
-      "source": "Tirawa",
-      "sourcePage": "https://horizon.tirawa.com/article/liran-pays-aux-tresors-insoupconnes",
-      "license": "نیازمند بررسی مجوز استفاده مجدد"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Single%20eagle.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Single_eagle.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Devaki surya",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "id": "place-azadi",
       "category": "places",
       "answer": "برج آزادی",
       "aliases": [
-        "برج شهیاد",
+        "برج آزادی",
         "برج آزادی تهران"
       ],
       "difficulty": "easy",
-      "image": "https://i.insider.com/533ed60deab8eaa65c52bb96?auto=webp&format=jpeg&width=1000",
-      "source": "Business Insider",
-      "sourcePage": "https://www.businessinsider.com/beautiful-tourist-attractions-in-iran-2014-4",
-      "license": "نیازمند بررسی مجوز استفاده مجدد"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Azadi%20Tower%20in%20the%20spring.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Azadi_Tower_in_the_spring.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Bahador Hayzadeh",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "place-persepolis",
+      "category": "places",
+      "answer": "تخت جمشید",
+      "aliases": [
+        "تخت جمشید",
+        "پرسپولیس"
+      ],
+      "difficulty": "medium",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Persepolis%2C%20Iran%281%29.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Persepolis,_Iran(1).jpg",
+      "license": "CC0 1.0",
+      "credit": "Stefano Vigorelli",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
       "id": "place-khaju-bridge",
       "category": "places",
       "answer": "پل خواجو",
       "aliases": [
-        "پل خواجو اصفهان"
+        "پل خواجو",
+        "پل بابا رکن‌الدین"
       ],
       "difficulty": "medium",
-      "image": "https://media.admiddleeast.com/photos/66e1a987534d491b1d01c7a6/master/w_1024%2Cc_limit/Khaju%2520Bridge.jpg",
-      "source": "AD Middle East",
-      "sourcePage": "https://www.admiddleeast.com/gallery/the-most-advanced-bridges-in-the-world",
-      "license": "نیازمند بررسی مجوز استفاده مجدد"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Khaju%20-%20Bridge.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Khaju_-_Bridge.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Alireza-Obohat",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "id": "place-naqsh-jahan",
       "category": "places",
       "answer": "میدان نقش جهان",
       "aliases": [
-        "میدان امام",
-        "میدان نقش جهان اصفهان"
+        "میدان نقش جهان",
+        "نقش جهان"
       ],
       "difficulty": "medium",
-      "image": "https://www.synotrip.com/sites/default/files/243641/naqsh-e-jahan-square-1024x539.jpg",
-      "source": "Synotrip",
-      "sourcePage": "https://www.synotrip.com/photos/iran/rezakou/yi-lang-dao-you-yi-lang-jiao-ke-wen-zu-zhi-shi-jie-wen-hua-yi-chan-iran-unesco",
-      "license": "نیازمند بررسی مجوز استفاده مجدد"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Naghshejahan.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Naghshejahan.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Dolphinphoto5d",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
-      "id": "place-milad-tower",
-      "category": "places",
-      "answer": "برج میلاد",
+      "id": "object-kettle",
+      "category": "objects",
+      "answer": "کتری",
       "aliases": [
-        "برج میلاد تهران"
+        "کتری",
+        "کتری آب"
       ],
       "difficulty": "easy",
-      "image": "https://www.irannegintravel.com/uploads/Highlights/Milad%20Tower/Main.jpg",
-      "source": "Iran Negin Travel",
-      "sourcePage": "https://www.irannegintravel.com/filter-highlights?city=64",
-      "license": "نیازمند بررسی مجوز استفاده مجدد"
-    },
-    {
-      "id": "object-copper-kettle",
-      "category": "objects",
-      "answer": "کتری مسی",
-      "aliases": [
-        "کتری مسی",
-        "کتری"
-      ],
-      "difficulty": "medium",
-      "image": "https://i.ebayimg.com/images/g/QVgAAOSwWJ5fIRix/s-l1200.jpg",
-      "source": "eBay listing image",
-      "sourcePage": "https://www.ebay.com/itm/335533218902",
-      "license": "نیازمند بررسی مجوز استفاده مجدد"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kettle%2013.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kettle_13.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "BogTar201213",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "id": "object-bicycle",
@@ -271,10 +286,12 @@
         "دوچرخه"
       ],
       "difficulty": "easy",
-      "image": "https://framerusercontent.com/images/nVAF38ScmAJjOXPSNjYsOlxzfI.jpg?height=2160&scale-down-to=2048&width=3840",
-      "source": "Rosendal Cykel",
-      "sourcePage": "https://www.rosendalcykel.se/",
-      "license": "نیازمند بررسی مجوز استفاده مجدد"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bike-side.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bike-side.jpg",
+      "license": "CC0 1.0",
+      "credit": "MartinThoma",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
       "id": "object-camera",
@@ -284,44 +301,45 @@
         "دوربین",
         "دوربین عکاسی"
       ],
-      "difficulty": "easy",
-      "image": "https://www.analogsenses.com/assets/images/flickr/20187742389_043553d91a_o.jpg",
-      "source": "Analog Senses",
-      "sourcePage": "https://www.analogsenses.com/2015/08/07/product-photography-on-the-cheap-creating-a-studio-like-environment-at-home/",
-      "license": "نیازمند بررسی مجوز استفاده مجدد"
+      "difficulty": "medium",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20school%20camera.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_school_camera.jpg",
+      "license": "CC0 1.0",
+      "credit": "Swanie227",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
       "id": "object-guitar",
       "category": "objects",
       "answer": "گیتار",
       "aliases": [
-        "گیتار آکوستیک"
+        "گیتار",
+        "گیتار کلاسیک"
       ],
       "difficulty": "medium",
-      "image": "https://cdn.shopify.com/s/files/1/0568/3150/8503/files/2017D-18Authemtic1939.jpg",
-      "source": "Studio 1 Vintage",
-      "sourcePage": "https://studio1-vintage.com/zh-cn/blogs/news/refreshed-martin-acoustic-guitars",
-      "license": "نیازمند بررسی مجوز استفاده مجدد"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Classical%20Guitar.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Classical_Guitar.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Arashk rp2",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
       "id": "object-lantern",
       "category": "objects",
       "answer": "فانوس",
       "aliases": [
-        "فانوس قدیمی",
+        "فانوس",
         "چراغ فانوسی"
       ],
       "difficulty": "medium",
-      "image": "https://thehome.ae/wp-content/uploads/2024/12/ADRO-METAL-LANTERN-GOLD-17X12X26-4.jpg",
-      "source": "THE HOME UAE",
-      "sourcePage": "https://thehome.ae/product/adro-metal-lantern-26-cm/",
-      "license": "نیازمند بررسی مجوز استفاده مجدد"
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20hanging%20lantern.jpg?width=1280",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_hanging_lantern.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Sridhar Rao",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
-  ],
-  "notes": [
-    "تمام آدرس‌های image لینک مستقیم تصویر هستند و بازی بدون تغییر سورس آن‌ها را از database.json می‌خواند.",
-    "شش تصویر بازیگر با نام واقعی و منبع مشخص انتخاب شده‌اند؛ لینک‌های بازیگران روی دامنه upload.wikimedia.org هستند و ممکن است در ایران فیلتر باشند.",
-    "مجوز تصاویر با برچسب نیازمند بررسی مجوز استفاده مجدد برای انتشار عمومی/تجاری تأیید نشده است.",
-    "دسترسی واقعی از داخل ایران فقط با آزمایش روی اینترنت اپراتورهای ایران قابل تأیید است."
   ]
 }
