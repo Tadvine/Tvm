@@ -1,0 +1,83 @@
+{
+  "version": "0.1.1",
+  "description": "بانک مستقل تصاویر آزمایشی PIXEL HUNT. این بانک برای تست اولیه بازی ساخته شده است؛ تصاویر فعلی تولیدشده با هوش مصنوعی هستند و بانک بازیگران سینمای ایران هنوز باید با عکس‌های واقعی و دارای مجوز تکمیل شود.",
+  "categories": {
+    "actors": "بازیگران سینمای ایران",
+    "animals": "حیوانات",
+    "places": "مکان‌های معروف ایران",
+    "objects": "اشیای روزمره"
+  },
+  "images": [
+    {
+      "id": "animal-cat",
+      "category": "animals",
+      "answer": "گربه",
+      "aliases": [
+        "گربهٔ پرشین"
+      ],
+      "difficulty": "easy",
+      "image": "database/images/animals/animal-cat.webp",
+      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+    },
+    {
+      "id": "animal-fox",
+      "category": "animals",
+      "answer": "روباه",
+      "aliases": [
+        "روباه"
+      ],
+      "difficulty": "medium",
+      "image": "database/images/animals/animal-fox.webp",
+      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+    },
+    {
+      "id": "place-azadi",
+      "category": "places",
+      "answer": "برج آزادی",
+      "aliases": [
+        "برج آزادی تهران"
+      ],
+      "difficulty": "easy",
+      "image": "database/images/places/place-azadi.webp",
+      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+    },
+    {
+      "id": "place-persepolis",
+      "category": "places",
+      "answer": "تخت جمشید",
+      "aliases": [
+        "تخت جمشید"
+      ],
+      "difficulty": "medium",
+      "image": "database/images/places/place-persepolis.webp",
+      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+    },
+    {
+      "id": "object-bicycle",
+      "category": "objects",
+      "answer": "دوچرخه",
+      "aliases": [
+        "دوچرخه"
+      ],
+      "difficulty": "easy",
+      "image": "database/images/objects/object-bicycle.webp",
+      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+    },
+    {
+      "id": "object-teapot",
+      "category": "objects",
+      "answer": "قوری مسی",
+      "aliases": [
+        "قوری"
+      ],
+      "difficulty": "medium",
+      "image": "database/images/objects/object-teapot.webp",
+      "source": "تصویر تولیدشده با هوش مصنوعی؛ فقط برای آزمایش نسخه اولیه"
+    }
+  ],
+  "notes": [
+    "تصاویر آزمایشی و موقت هستند.",
+    "دسته بازیگران عمداً خالی مانده تا تصویر ساختگی به‌عنوان بازیگر واقعی معرفی نشود.",
+    "برای افزودن تصویر، فایل WebP را در پوشه دسته مربوط قرار دهید و یک رکورد مشابه به آرایه images اضافه کنید."
+  ]
+}
