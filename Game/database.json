@@ -1,345 +1,1830 @@
 {
-  "version": "0.2.3",
-  "description": "بانک مستقل تصاویر PIXEL HUNT؛ تمام تصاویر از Wikimedia Commons هستند. عکس‌های حیوانات تک‌سوژه‌ای انتخاب شده‌اند. آدرس تصویر از Special:FilePath و صفحه منبع و مجوز برای انتساب ثبت شده است.",
-  "imageMode": "remote-url",
-  "sourcePolicy": "Wikimedia Commons only",
+  "version": "0.1.0",
   "categories": {
-    "actors": "بازیگران سینمای ایران",
-    "animals": "حیوانات",
-    "places": "مکان‌های معروف ایران",
-    "objects": "اشیای روزمره"
-  },
-  "totalImages": 21,
-  "images": [
-    {
-      "id": "actor-arman-darvish",
-      "category": "actors",
-      "answer": "آرمان درویش",
-      "aliases": [
-        "آرمان درویش"
-      ],
-      "difficulty": "medium",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Arman_Darvish.jpg",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Arman_Darvish.jpg",
-      "license": "CC BY 4.0",
-      "credit": "Samira Sadrnejad / Mehr News Agency",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    "addition": {
+      "label": "جمع",
+      "questions": [
+        {
+          "id": "addition-001",
+          "q": "30 + 28",
+          "answer": 58,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-002",
+          "q": "73 + 34",
+          "answer": 107,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-003",
+          "q": "340 + 251",
+          "answer": 591,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-004",
+          "q": "26 + 27",
+          "answer": 53,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-005",
+          "q": "5 + 32",
+          "answer": 37,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-006",
+          "q": "186 + 431",
+          "answer": 617,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-007",
+          "q": "24 + 6",
+          "answer": 30,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-008",
+          "q": "38 + 65",
+          "answer": 103,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-009",
+          "q": "250 + 122",
+          "answer": 372,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-010",
+          "q": "19 + 27",
+          "answer": 46,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-011",
+          "q": "81 + 62",
+          "answer": 143,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-012",
+          "q": "132 + 91",
+          "answer": 223,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-013",
+          "q": "9 + 6",
+          "answer": 15,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-014",
+          "q": "44 + 71",
+          "answer": 115,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-015",
+          "q": "33 + 446",
+          "answer": 479,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-016",
+          "q": "19 + 26",
+          "answer": 45,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-017",
+          "q": "30 + 52",
+          "answer": 82,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-018",
+          "q": "262 + 348",
+          "answer": 610,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-019",
+          "q": "9 + 4",
+          "answer": 13,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-020",
+          "q": "5 + 79",
+          "answer": 84,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-021",
+          "q": "285 + 167",
+          "answer": 452,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-022",
+          "q": "27 + 9",
+          "answer": 36,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-023",
+          "q": "16 + 98",
+          "answer": 114,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-024",
+          "q": "257 + 440",
+          "answer": 697,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-025",
+          "q": "27 + 24",
+          "answer": 51,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-026",
+          "q": "88 + 61",
+          "answer": 149,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-027",
+          "q": "93 + 76",
+          "answer": 169,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-028",
+          "q": "29 + 16",
+          "answer": 45,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-029",
+          "q": "17 + 81",
+          "answer": 98,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-030",
+          "q": "379 + 310",
+          "answer": 689,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-031",
+          "q": "15 + 29",
+          "answer": 44,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-032",
+          "q": "24 + 95",
+          "answer": 119,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-033",
+          "q": "266 + 365",
+          "answer": 631,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-034",
+          "q": "14 + 25",
+          "answer": 39,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-035",
+          "q": "70 + 23",
+          "answer": 93,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-036",
+          "q": "302 + 251",
+          "answer": 553,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-037",
+          "q": "30 + 6",
+          "answer": 36,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-038",
+          "q": "38 + 58",
+          "answer": 96,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-039",
+          "q": "181 + 308",
+          "answer": 489,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-040",
+          "q": "21 + 26",
+          "answer": 47,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-041",
+          "q": "81 + 34",
+          "answer": 115,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-042",
+          "q": "277 + 39",
+          "answer": 316,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-043",
+          "q": "13 + 10",
+          "answer": 23,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-044",
+          "q": "32 + 47",
+          "answer": 79,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-045",
+          "q": "330 + 107",
+          "answer": 437,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-046",
+          "q": "29 + 22",
+          "answer": 51,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-047",
+          "q": "74 + 35",
+          "answer": 109,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-048",
+          "q": "111 + 189",
+          "answer": 300,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-049",
+          "q": "21 + 19",
+          "answer": 40,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-050",
+          "q": "16 + 90",
+          "answer": 106,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-051",
+          "q": "295 + 104",
+          "answer": 399,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-052",
+          "q": "25 + 17",
+          "answer": 42,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-053",
+          "q": "11 + 5",
+          "answer": 16,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-054",
+          "q": "286 + 268",
+          "answer": 554,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-055",
+          "q": "23 + 10",
+          "answer": 33,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-056",
+          "q": "21 + 33",
+          "answer": 54,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-057",
+          "q": "316 + 112",
+          "answer": 428,
+          "difficulty": "hard"
+        },
+        {
+          "id": "addition-058",
+          "q": "20 + 28",
+          "answer": 48,
+          "difficulty": "easy"
+        },
+        {
+          "id": "addition-059",
+          "q": "61 + 51",
+          "answer": 112,
+          "difficulty": "medium"
+        },
+        {
+          "id": "addition-060",
+          "q": "39 + 266",
+          "answer": 305,
+          "difficulty": "hard"
+        }
+      ]
     },
-    {
-      "id": "actor-javad-ezzati",
-      "category": "actors",
-      "answer": "جواد عزتی",
-      "aliases": [
-        "جواد عزتی",
-        "محمدجواد عزتی"
-      ],
-      "difficulty": "easy",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Javad_Ezzati.jpg",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Javad_Ezzati.jpg",
-      "license": "CC BY 4.0",
-      "credit": "Ali Haddadi Asl / Mehr News Agency",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    "subtraction": {
+      "label": "تفریق",
+      "questions": [
+        {
+          "id": "subtraction-001",
+          "q": "38 − 38",
+          "answer": 0,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-002",
+          "q": "49 − 37",
+          "answer": 12,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-003",
+          "q": "587 − 304",
+          "answer": 283,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-004",
+          "q": "33 − 1",
+          "answer": 32,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-005",
+          "q": "126 − 117",
+          "answer": 9,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-006",
+          "q": "410 − 380",
+          "answer": 30,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-007",
+          "q": "27 − 26",
+          "answer": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-008",
+          "q": "98 − 24",
+          "answer": 74,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-009",
+          "q": "681 − 92",
+          "answer": 589,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-010",
+          "q": "11 − 7",
+          "answer": 4,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-011",
+          "q": "127 − 47",
+          "answer": 80,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-012",
+          "q": "135 − 114",
+          "answer": 21,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-013",
+          "q": "37 − 29",
+          "answer": 8,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-014",
+          "q": "139 − 120",
+          "answer": 19,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-015",
+          "q": "503 − 479",
+          "answer": 24,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-016",
+          "q": "18 − 8",
+          "answer": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-017",
+          "q": "129 − 75",
+          "answer": 54,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-018",
+          "q": "512 − 27",
+          "answer": 485,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-019",
+          "q": "20 − 15",
+          "answer": 5,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-020",
+          "q": "134 − 58",
+          "answer": 76,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-021",
+          "q": "356 − 300",
+          "answer": 56,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-022",
+          "q": "36 − 11",
+          "answer": 25,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-023",
+          "q": "90 − 68",
+          "answer": 22,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-024",
+          "q": "509 − 46",
+          "answer": 463,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-025",
+          "q": "20 − 2",
+          "answer": 18,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-026",
+          "q": "93 − 70",
+          "answer": 23,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-027",
+          "q": "633 − 614",
+          "answer": 19,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-028",
+          "q": "28 − 15",
+          "answer": 13,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-029",
+          "q": "126 − 121",
+          "answer": 5,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-030",
+          "q": "527 − 332",
+          "answer": 195,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-031",
+          "q": "40 − 10",
+          "answer": 30,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-032",
+          "q": "134 − 60",
+          "answer": 74,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-033",
+          "q": "479 − 38",
+          "answer": 441,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-034",
+          "q": "32 − 11",
+          "answer": 21,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-035",
+          "q": "106 − 42",
+          "answer": 64,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-036",
+          "q": "538 − 517",
+          "answer": 21,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-037",
+          "q": "40 − 19",
+          "answer": 21,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-038",
+          "q": "30 − 29",
+          "answer": 1,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-039",
+          "q": "682 − 266",
+          "answer": 416,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-040",
+          "q": "33 − 19",
+          "answer": 14,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-041",
+          "q": "123 − 55",
+          "answer": 68,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-042",
+          "q": "225 − 206",
+          "answer": 19,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-043",
+          "q": "19 − 2",
+          "answer": 17,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-044",
+          "q": "73 − 66",
+          "answer": 7,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-045",
+          "q": "322 − 86",
+          "answer": 236,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-046",
+          "q": "37 − 1",
+          "answer": 36,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-047",
+          "q": "115 − 106",
+          "answer": 9,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-048",
+          "q": "408 − 130",
+          "answer": 278,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-049",
+          "q": "30 − 28",
+          "answer": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-050",
+          "q": "107 − 58",
+          "answer": 49,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-051",
+          "q": "569 − 221",
+          "answer": 348,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-052",
+          "q": "25 − 15",
+          "answer": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-053",
+          "q": "54 − 14",
+          "answer": 40,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-054",
+          "q": "633 − 24",
+          "answer": 609,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-055",
+          "q": "32 − 23",
+          "answer": 9,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-056",
+          "q": "143 − 100",
+          "answer": 43,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-057",
+          "q": "452 − 197",
+          "answer": 255,
+          "difficulty": "hard"
+        },
+        {
+          "id": "subtraction-058",
+          "q": "27 − 25",
+          "answer": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": "subtraction-059",
+          "q": "112 − 103",
+          "answer": 9,
+          "difficulty": "medium"
+        },
+        {
+          "id": "subtraction-060",
+          "q": "123 − 40",
+          "answer": 83,
+          "difficulty": "hard"
+        }
+      ]
     },
-    {
-      "id": "actor-navid-mohammadzadeh",
-      "category": "actors",
-      "answer": "نوید محمدزاده",
-      "aliases": [
-        "نوید محمدزاده"
-      ],
-      "difficulty": "easy",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Navid_Mohammadzadeh_13970928.jpg",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Navid_Mohammadzadeh_13970928.jpg",
-      "license": "CC BY 4.0",
-      "credit": "Mehdi Marizad / Fars Media Corporation",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    "multiplication": {
+      "label": "ضرب",
+      "questions": [
+        {
+          "id": "multiplication-001",
+          "q": "2 × 8",
+          "answer": 16,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-002",
+          "q": "13 × 9",
+          "answer": 117,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-003",
+          "q": "20 × 17",
+          "answer": 340,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-004",
+          "q": "9 × 7",
+          "answer": 63,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-005",
+          "q": "9 × 9",
+          "answer": 81,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-006",
+          "q": "15 × 22",
+          "answer": 330,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-007",
+          "q": "8 × 2",
+          "answer": 16,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-008",
+          "q": "7 × 11",
+          "answer": 77,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-009",
+          "q": "17 × 13",
+          "answer": 221,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-010",
+          "q": "7 × 6",
+          "answer": 42,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-011",
+          "q": "6 × 14",
+          "answer": 84,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-012",
+          "q": "20 × 24",
+          "answer": 480,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-013",
+          "q": "2 × 7",
+          "answer": 14,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-014",
+          "q": "10 × 3",
+          "answer": 30,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-015",
+          "q": "21 × 20",
+          "answer": 420,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-016",
+          "q": "5 × 6",
+          "answer": 30,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-017",
+          "q": "11 × 15",
+          "answer": 165,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-018",
+          "q": "25 × 21",
+          "answer": 525,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-019",
+          "q": "7 × 8",
+          "answer": 56,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-020",
+          "q": "14 × 11",
+          "answer": 154,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-021",
+          "q": "24 × 13",
+          "answer": 312,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-022",
+          "q": "8 × 7",
+          "answer": 56,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-023",
+          "q": "10 × 7",
+          "answer": 70,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-024",
+          "q": "18 × 12",
+          "answer": 216,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-025",
+          "q": "3 × 8",
+          "answer": 24,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-026",
+          "q": "15 × 5",
+          "answer": 75,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-027",
+          "q": "25 × 19",
+          "answer": 475,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-028",
+          "q": "3 × 2",
+          "answer": 6,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-029",
+          "q": "12 × 11",
+          "answer": 132,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-030",
+          "q": "20 × 7",
+          "answer": 140,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-031",
+          "q": "7 × 5",
+          "answer": 35,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-032",
+          "q": "15 × 11",
+          "answer": 165,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-033",
+          "q": "12 × 9",
+          "answer": 108,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-034",
+          "q": "8 × 4",
+          "answer": 32,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-035",
+          "q": "14 × 3",
+          "answer": 42,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-036",
+          "q": "13 × 21",
+          "answer": 273,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-037",
+          "q": "7 × 7",
+          "answer": 49,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-038",
+          "q": "7 × 3",
+          "answer": 21,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-039",
+          "q": "19 × 18",
+          "answer": 342,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-040",
+          "q": "2 × 2",
+          "answer": 4,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-041",
+          "q": "7 × 4",
+          "answer": 28,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-042",
+          "q": "11 × 14",
+          "answer": 154,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-043",
+          "q": "3 × 9",
+          "answer": 27,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-044",
+          "q": "11 × 5",
+          "answer": 55,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-045",
+          "q": "13 × 6",
+          "answer": 78,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-046",
+          "q": "3 × 5",
+          "answer": 15,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-047",
+          "q": "13 × 7",
+          "answer": 91,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-048",
+          "q": "17 × 15",
+          "answer": 255,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-049",
+          "q": "3 × 6",
+          "answer": 18,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-050",
+          "q": "6 × 8",
+          "answer": 48,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-051",
+          "q": "14 × 16",
+          "answer": 224,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-052",
+          "q": "5 × 2",
+          "answer": 10,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-053",
+          "q": "10 × 6",
+          "answer": 60,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-054",
+          "q": "12 × 19",
+          "answer": 228,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-055",
+          "q": "8 × 9",
+          "answer": 72,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-056",
+          "q": "9 × 8",
+          "answer": 72,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-057",
+          "q": "11 × 12",
+          "answer": 132,
+          "difficulty": "hard"
+        },
+        {
+          "id": "multiplication-058",
+          "q": "6 × 3",
+          "answer": 18,
+          "difficulty": "easy"
+        },
+        {
+          "id": "multiplication-059",
+          "q": "15 × 6",
+          "answer": 90,
+          "difficulty": "medium"
+        },
+        {
+          "id": "multiplication-060",
+          "q": "11 × 8",
+          "answer": 88,
+          "difficulty": "hard"
+        }
+      ]
     },
-    {
-      "id": "actor-parviz-parastui",
-      "category": "actors",
-      "answer": "پرویز پرستویی",
-      "aliases": [
-        "پرویز پرستویی"
-      ],
-      "difficulty": "easy",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Parviz_Parastui_1405.png",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Parviz_Parastui_1405.png",
-      "license": "CC BY 4.0",
-      "credit": "Masoud Shahrestani / Tasnim News Agency",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    "division": {
+      "label": "تقسیم",
+      "questions": [
+        {
+          "id": "division-001",
+          "q": "72 ÷ 8",
+          "answer": 9,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-002",
+          "q": "143 ÷ 11",
+          "answer": 13,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-003",
+          "q": "391 ÷ 23",
+          "answer": 17,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-004",
+          "q": "36 ÷ 9",
+          "answer": 4,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-005",
+          "q": "24 ÷ 8",
+          "answer": 3,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-006",
+          "q": "437 ÷ 23",
+          "answer": 19,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-007",
+          "q": "20 ÷ 4",
+          "answer": 5,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-008",
+          "q": "91 ÷ 7",
+          "answer": 13,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-009",
+          "q": "120 ÷ 10",
+          "answer": 12,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-010",
+          "q": "40 ÷ 5",
+          "answer": 8,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-011",
+          "q": "210 ÷ 14",
+          "answer": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-012",
+          "q": "170 ÷ 10",
+          "answer": 17,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-013",
+          "q": "21 ÷ 7",
+          "answer": 3,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-014",
+          "q": "60 ÷ 10",
+          "answer": 6,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-015",
+          "q": "400 ÷ 16",
+          "answer": 25,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-016",
+          "q": "18 ÷ 3",
+          "answer": 6,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-017",
+          "q": "65 ÷ 13",
+          "answer": 5,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-018",
+          "q": "24 ÷ 12",
+          "answer": 2,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-019",
+          "q": "56 ÷ 7",
+          "answer": 8,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-020",
+          "q": "21 ÷ 3",
+          "answer": 7,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-021",
+          "q": "336 ÷ 24",
+          "answer": 14,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-022",
+          "q": "12 ÷ 6",
+          "answer": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-023",
+          "q": "144 ÷ 12",
+          "answer": 12,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-024",
+          "q": "154 ÷ 22",
+          "answer": 7,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-025",
+          "q": "27 ÷ 9",
+          "answer": 3,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-026",
+          "q": "110 ÷ 11",
+          "answer": 10,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-027",
+          "q": "112 ÷ 8",
+          "answer": 14,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-028",
+          "q": "63 ÷ 9",
+          "answer": 7,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-029",
+          "q": "72 ÷ 6",
+          "answer": 12,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-030",
+          "q": "195 ÷ 15",
+          "answer": 13,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-031",
+          "q": "10 ÷ 2",
+          "answer": 5,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-032",
+          "q": "70 ÷ 7",
+          "answer": 10,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-033",
+          "q": "408 ÷ 17",
+          "answer": 24,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-034",
+          "q": "36 ÷ 6",
+          "answer": 6,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-035",
+          "q": "56 ÷ 4",
+          "answer": 14,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-036",
+          "q": "460 ÷ 23",
+          "answer": 20,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-037",
+          "q": "48 ÷ 8",
+          "answer": 6,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-038",
+          "q": "45 ÷ 3",
+          "answer": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-039",
+          "q": "408 ÷ 24",
+          "answer": 17,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-040",
+          "q": "54 ÷ 6",
+          "answer": 9,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-041",
+          "q": "108 ÷ 9",
+          "answer": 12,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-042",
+          "q": "450 ÷ 18",
+          "answer": 25,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-043",
+          "q": "24 ÷ 4",
+          "answer": 6,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-044",
+          "q": "165 ÷ 15",
+          "answer": 11,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-045",
+          "q": "180 ÷ 12",
+          "answer": 15,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-046",
+          "q": "18 ÷ 2",
+          "answer": 9,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-047",
+          "q": "120 ÷ 12",
+          "answer": 10,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-048",
+          "q": "325 ÷ 25",
+          "answer": 13,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-049",
+          "q": "35 ÷ 5",
+          "answer": 7,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-050",
+          "q": "225 ÷ 15",
+          "answer": 15,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-051",
+          "q": "300 ÷ 15",
+          "answer": 20,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-052",
+          "q": "30 ÷ 5",
+          "answer": 6,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-053",
+          "q": "48 ÷ 6",
+          "answer": 8,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-054",
+          "q": "345 ÷ 23",
+          "answer": 15,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-055",
+          "q": "45 ÷ 5",
+          "answer": 9,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-056",
+          "q": "104 ÷ 8",
+          "answer": 13,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-057",
+          "q": "266 ÷ 19",
+          "answer": 14,
+          "difficulty": "hard"
+        },
+        {
+          "id": "division-058",
+          "q": "30 ÷ 6",
+          "answer": 5,
+          "difficulty": "easy"
+        },
+        {
+          "id": "division-059",
+          "q": "30 ÷ 15",
+          "answer": 2,
+          "difficulty": "medium"
+        },
+        {
+          "id": "division-060",
+          "q": "182 ÷ 14",
+          "answer": 13,
+          "difficulty": "hard"
+        }
+      ]
     },
-    {
-      "id": "actor-taraneh-alidoosti",
-      "category": "actors",
-      "answer": "ترانه علیدوستی",
-      "aliases": [
-        "ترانه علیدوستی"
-      ],
-      "difficulty": "medium",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Taraneh_Alidoosti_IMAGE635254244612958258.jpg",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Taraneh_Alidoosti_IMAGE635254244612958258.jpg",
-      "license": "CC BY 4.0",
-      "credit": "Mahdi Aziminejad / Nasim Online",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "id": "actor-leila-hatami",
-      "category": "actors",
-      "answer": "لیلا حاتمی",
-      "aliases": [
-        "لیلا حاتمی"
-      ],
-      "difficulty": "medium",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/3/32/Leila_Hatami_13921211230301435.jpg",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Leila_Hatami_13921211230301435.jpg",
-      "license": "CC BY 4.0",
-      "credit": "Sina Shiri / Fars Media Corporation",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "id": "animal-persian-cat",
-      "category": "animals",
-      "answer": "گربه",
-      "aliases": [
-        "گربه",
-        "گربه ایرانی",
-        "گربه پرشین"
-      ],
-      "difficulty": "easy",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Persian_c.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Persian_c.jpg",
-      "license": "CC BY-SA 4.0",
-      "credit": "AmirSoleimani",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "id": "animal-iranian-cheetah",
-      "category": "animals",
-      "answer": "یوزپلنگ",
-      "aliases": [
-        "یوزپلنگ",
-        "یوزپلنگ آسیایی",
-        "یوز ایرانی"
-      ],
-      "difficulty": "hard",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kooshki%20%28Iranian%20Cheetah%29%2003.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kooshki_(Iranian_Cheetah)_03.jpg",
-      "license": "CC BY 4.0",
-      "credit": "Erfan Kouchari / Tasnim News Agency",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "id": "animal-fox",
-      "category": "animals",
-      "answer": "روباه",
-      "aliases": [
-        "روباه",
-        "روباه قرمز"
-      ],
-      "difficulty": "medium",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fox%20in%20the%20zoo.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Fox_in_the_zoo.jpg",
-      "license": "CC BY-SA 4.0",
-      "credit": "MarwanAndrew",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "id": "animal-deer",
-      "category": "animals",
-      "answer": "گوزن",
-      "aliases": [
-        "گوزن",
-        "آهو"
-      ],
-      "difficulty": "medium",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/White-tailed%20Deer%20Doe.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:White-tailed_Deer_Doe.jpg",
-      "license": "CC BY-SA 4.0",
-      "credit": "Quist",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "id": "animal-wolf",
-      "category": "animals",
-      "answer": "گرگ",
-      "aliases": [
-        "گرگ"
-      ],
-      "difficulty": "medium",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Howling%20wolf%201.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Howling_wolf_1.jpg",
-      "license": "CC BY 4.0",
-      "credit": "Kikimora mashenka",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
-    },
-    {
-      "id": "animal-eagle",
-      "category": "animals",
-      "answer": "عقاب",
-      "aliases": [
-        "عقاب"
-      ],
-      "difficulty": "medium",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Single%20eagle.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Single_eagle.jpg",
-      "license": "CC BY-SA 4.0",
-      "credit": "Devaki surya",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "id": "place-azadi",
-      "category": "places",
-      "answer": "برج آزادی",
-      "aliases": [
-        "برج آزادی",
-        "برج آزادی تهران"
-      ],
-      "difficulty": "easy",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Azadi%20Tower%20in%20the%20spring.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Azadi_Tower_in_the_spring.jpg",
-      "license": "CC BY-SA 4.0",
-      "credit": "Bahador Hayzadeh",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "id": "place-persepolis",
-      "category": "places",
-      "answer": "تخت جمشید",
-      "aliases": [
-        "تخت جمشید",
-        "پرسپولیس"
-      ],
-      "difficulty": "medium",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Persepolis%2C%20Iran%281%29.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Persepolis,_Iran(1).jpg",
-      "license": "CC0 1.0",
-      "credit": "Stefano Vigorelli",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    },
-    {
-      "id": "place-khaju-bridge",
-      "category": "places",
-      "answer": "پل خواجو",
-      "aliases": [
-        "پل خواجو",
-        "پل بابا رکن‌الدین"
-      ],
-      "difficulty": "medium",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Khaju%20-%20Bridge.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Khaju_-_Bridge.jpg",
-      "license": "CC BY-SA 4.0",
-      "credit": "Alireza-Obohat",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "id": "place-naqsh-jahan",
-      "category": "places",
-      "answer": "میدان نقش جهان",
-      "aliases": [
-        "میدان نقش جهان",
-        "نقش جهان"
-      ],
-      "difficulty": "medium",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Naghshejahan.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Naghshejahan.jpg",
-      "license": "CC BY-SA 4.0",
-      "credit": "Dolphinphoto5d",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "id": "object-kettle",
-      "category": "objects",
-      "answer": "کتری",
-      "aliases": [
-        "کتری",
-        "کتری آب"
-      ],
-      "difficulty": "easy",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kettle%2013.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kettle_13.jpg",
-      "license": "CC BY-SA 4.0",
-      "credit": "BogTar201213",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "id": "object-bicycle",
-      "category": "objects",
-      "answer": "دوچرخه",
-      "aliases": [
-        "دوچرخه"
-      ],
-      "difficulty": "easy",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bike-side.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Bike-side.jpg",
-      "license": "CC0 1.0",
-      "credit": "MartinThoma",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    },
-    {
-      "id": "object-camera",
-      "category": "objects",
-      "answer": "دوربین عکاسی",
-      "aliases": [
-        "دوربین",
-        "دوربین عکاسی"
-      ],
-      "difficulty": "medium",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Old%20school%20camera.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_school_camera.jpg",
-      "license": "CC0 1.0",
-      "credit": "Swanie227",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
-    },
-    {
-      "id": "object-guitar",
-      "category": "objects",
-      "answer": "گیتار",
-      "aliases": [
-        "گیتار",
-        "گیتار کلاسیک"
-      ],
-      "difficulty": "medium",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Classical%20Guitar.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_Classical_Guitar.jpg",
-      "license": "CC BY-SA 4.0",
-      "credit": "Arashk rp2",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
-    {
-      "id": "object-lantern",
-      "category": "objects",
-      "answer": "فانوس",
-      "aliases": [
-        "فانوس",
-        "چراغ فانوسی"
-      ],
-      "difficulty": "medium",
-      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20hanging%20lantern.jpg?width=1280",
-      "source": "Wikimedia Commons",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:A_hanging_lantern.jpg",
-      "license": "CC BY-SA 4.0",
-      "credit": "Sridhar Rao",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "mixed": {
+      "label": "ترکیبی",
+      "questions": [
+        {
+          "id": "mixed-001",
+          "q": "9 × 4 + 2",
+          "answer": 38,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-002",
+          "q": "(38 + 10) × 5",
+          "answer": 240,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-003",
+          "q": "19 × 5 − 13",
+          "answer": 82,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-004",
+          "q": "8 × 7 + 7",
+          "answer": 63,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-005",
+          "q": "(10 + 17) × 9",
+          "answer": 243,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-006",
+          "q": "18 × 10 − 11",
+          "answer": 169,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-007",
+          "q": "5 × 9 + 5",
+          "answer": 50,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-008",
+          "q": "(13 + 18) × 6",
+          "answer": 186,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-009",
+          "q": "19 × 10 − 3",
+          "answer": 187,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-010",
+          "q": "9 × 5 + 15",
+          "answer": 60,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-011",
+          "q": "(38 + 4) × 9",
+          "answer": 378,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-012",
+          "q": "10 × 8 − 5",
+          "answer": 75,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-013",
+          "q": "8 × 6 + 13",
+          "answer": 61,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-014",
+          "q": "(26 + 18) × 7",
+          "answer": 308,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-015",
+          "q": "5 × 12 − 11",
+          "answer": 49,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-016",
+          "q": "2 × 4 + 5",
+          "answer": 13,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-017",
+          "q": "(25 + 9) × 6",
+          "answer": 204,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-018",
+          "q": "22 × 8 − 12",
+          "answer": 164,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-019",
+          "q": "5 × 9 + 6",
+          "answer": 51,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-020",
+          "q": "(34 + 5) × 6",
+          "answer": 234,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-021",
+          "q": "12 × 4 − 9",
+          "answer": 39,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-022",
+          "q": "9 × 8 + 3",
+          "answer": 75,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-023",
+          "q": "(10 + 14) × 3",
+          "answer": 72,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-024",
+          "q": "16 × 9 − 5",
+          "answer": 139,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-025",
+          "q": "5 × 8 + 4",
+          "answer": 44,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-026",
+          "q": "(32 + 8) × 3",
+          "answer": 120,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-027",
+          "q": "22 × 8 − 10",
+          "answer": 166,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-028",
+          "q": "8 × 7 + 11",
+          "answer": 67,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-029",
+          "q": "(31 + 6) × 9",
+          "answer": 333,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-030",
+          "q": "18 × 7 − 5",
+          "answer": 121,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-031",
+          "q": "7 × 3 + 7",
+          "answer": 28,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-032",
+          "q": "(35 + 15) × 3",
+          "answer": 150,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-033",
+          "q": "6 × 4 − 9",
+          "answer": 15,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-034",
+          "q": "5 × 6 + 10",
+          "answer": 40,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-035",
+          "q": "(37 + 20) × 4",
+          "answer": 228,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-036",
+          "q": "21 × 12 − 4",
+          "answer": 248,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-037",
+          "q": "4 × 9 + 14",
+          "answer": 50,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-038",
+          "q": "(33 + 13) × 3",
+          "answer": 138,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-039",
+          "q": "24 × 4 − 2",
+          "answer": 94,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-040",
+          "q": "8 × 8 + 4",
+          "answer": 68,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-041",
+          "q": "(25 + 11) × 5",
+          "answer": 180,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-042",
+          "q": "19 × 5 − 8",
+          "answer": 87,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-043",
+          "q": "5 × 3 + 15",
+          "answer": 30,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-044",
+          "q": "(36 + 15) × 5",
+          "answer": 255,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-045",
+          "q": "18 × 4 − 6",
+          "answer": 66,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-046",
+          "q": "3 × 2 + 3",
+          "answer": 9,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-047",
+          "q": "(24 + 2) × 3",
+          "answer": 78,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-048",
+          "q": "12 × 5 − 8",
+          "answer": 52,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-049",
+          "q": "2 × 5 + 10",
+          "answer": 20,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-050",
+          "q": "(20 + 7) × 4",
+          "answer": 108,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-051",
+          "q": "17 × 9 − 8",
+          "answer": 145,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-052",
+          "q": "8 × 3 + 13",
+          "answer": 37,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-053",
+          "q": "(19 + 5) × 3",
+          "answer": 72,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-054",
+          "q": "13 × 3 − 9",
+          "answer": 30,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-055",
+          "q": "8 × 9 + 10",
+          "answer": 82,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-056",
+          "q": "(12 + 19) × 7",
+          "answer": 217,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-057",
+          "q": "18 × 11 − 15",
+          "answer": 183,
+          "difficulty": "hard"
+        },
+        {
+          "id": "mixed-058",
+          "q": "6 × 7 + 13",
+          "answer": 55,
+          "difficulty": "easy"
+        },
+        {
+          "id": "mixed-059",
+          "q": "(30 + 19) × 5",
+          "answer": 245,
+          "difficulty": "medium"
+        },
+        {
+          "id": "mixed-060",
+          "q": "13 × 6 − 11",
+          "answer": 67,
+          "difficulty": "hard"
+        }
+      ]
     }
-  ]
+  }
 }
